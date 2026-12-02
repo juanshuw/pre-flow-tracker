@@ -1,9 +1,9 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "summary": {
   "SharesOutstandingPCT": "16.36%",
   "ShareoutstandingTotal": "16",
-  "TotalHoldingsValue": "$26"
+  "TotalHoldingsValue": "$25"
  },
  "active_positions": [
   {
@@ -46,7 +46,7 @@
    "sharesHeld": "401,150",
    "sharesChange": "165,350",
    "sharesChangePCT": "70.123%",
-   "marketValue": "$4,156"
+   "marketValue": "$3,891"
   },
   {
    "ownerName": "Ameriprise Financial Inc",
@@ -54,7 +54,7 @@
    "sharesHeld": "200,167",
    "sharesChange": "200,167",
    "sharesChangePCT": "New",
-   "marketValue": "$2,074"
+   "marketValue": "$1,942"
   },
   {
    "ownerName": "Pillsbury Lake Capital Llc",
@@ -62,7 +62,7 @@
    "sharesHeld": "190,545",
    "sharesChange": "190,545",
    "sharesChangePCT": "New",
-   "marketValue": "$1,974"
+   "marketValue": "$1,848"
   },
   {
    "ownerName": "Millennium Management Llc",
@@ -70,7 +70,7 @@
    "sharesHeld": "169,805",
    "sharesChange": "43,719",
    "sharesChangePCT": "34.674%",
-   "marketValue": "$1,759"
+   "marketValue": "$1,647"
   },
   {
    "ownerName": "4D Advisors, Llc",
@@ -78,7 +78,7 @@
    "sharesHeld": "165,000",
    "sharesChange": "165,000",
    "sharesChangePCT": "New",
-   "marketValue": "$1,709"
+   "marketValue": "$1,601"
   },
   {
    "ownerName": "Marshall Wace, Llp",
@@ -86,7 +86,7 @@
    "sharesHeld": "157,489",
    "sharesChange": "110,162",
    "sharesChangePCT": "232.768%",
-   "marketValue": "$1,632"
+   "marketValue": "$1,528"
   },
   {
    "ownerName": "Jane Street Group, Llc",
@@ -94,7 +94,7 @@
    "sharesHeld": "135,335",
    "sharesChange": "-89,758",
    "sharesChangePCT": "-39.876%",
-   "marketValue": "$1,402"
+   "marketValue": "$1,313"
   },
   {
    "ownerName": "Walleye Capital Llc",
@@ -102,7 +102,7 @@
    "sharesHeld": "125,880",
    "sharesChange": "125,880",
    "sharesChangePCT": "New",
-   "marketValue": "$1,304"
+   "marketValue": "$1,221"
   },
   {
    "ownerName": "Point72 Asset Management, L.P.",
@@ -110,7 +110,7 @@
    "sharesHeld": "98,464",
    "sharesChange": "98,464",
    "sharesChangePCT": "New",
-   "marketValue": "$1,020"
+   "marketValue": "$955"
   },
   {
    "ownerName": "Citadel Advisors Llc",
@@ -118,7 +118,7 @@
    "sharesHeld": "96,109",
    "sharesChange": "79,922",
    "sharesChangePCT": "493.742%",
-   "marketValue": "$996"
+   "marketValue": "$932"
   },
   {
    "ownerName": "Two Sigma Investments, Lp",
@@ -126,7 +126,7 @@
    "sharesHeld": "87,286",
    "sharesChange": "87,286",
    "sharesChangePCT": "New",
-   "marketValue": "$904"
+   "marketValue": "$847"
   },
   {
    "ownerName": "Xtx Topco Ltd",
@@ -134,7 +134,7 @@
    "sharesHeld": "81,903",
    "sharesChange": "51,418",
    "sharesChangePCT": "168.667%",
-   "marketValue": "$849"
+   "marketValue": "$794"
   },
   {
    "ownerName": "Prelude Capital Management, Llc",
@@ -142,7 +142,7 @@
    "sharesHeld": "79,086",
    "sharesChange": "79,086",
    "sharesChangePCT": "New",
-   "marketValue": "$819"
+   "marketValue": "$767"
   },
   {
    "ownerName": "Qube Research & Technologies Ltd",
@@ -150,7 +150,7 @@
    "sharesHeld": "75,055",
    "sharesChange": "51,245",
    "sharesChangePCT": "215.225%",
-   "marketValue": "$778"
+   "marketValue": "$728"
   },
   {
    "ownerName": "Potrero Capital Research Llc",
@@ -158,7 +158,7 @@
    "sharesHeld": "64,943",
    "sharesChange": "64,943",
    "sharesChangePCT": "New",
-   "marketValue": "$673"
+   "marketValue": "$630"
   },
   {
    "ownerName": "Bank Of America Corp /De/",
@@ -166,7 +166,7 @@
    "sharesHeld": "56,110",
    "sharesChange": "56,110",
    "sharesChangePCT": "New",
-   "marketValue": "$581"
+   "marketValue": "$544"
   },
   {
    "ownerName": "Fortress Private Ledger, Llc",
@@ -174,7 +174,7 @@
    "sharesHeld": "50,282",
    "sharesChange": "50,282",
    "sharesChangePCT": "New",
-   "marketValue": "$521"
+   "marketValue": "$488"
   },
   {
    "ownerName": "Morgan Stanley",
@@ -182,7 +182,7 @@
    "sharesHeld": "39,626",
    "sharesChange": "16,183",
    "sharesChangePCT": "69.031%",
-   "marketValue": "$411"
+   "marketValue": "$384"
   },
   {
    "ownerName": "Balyasny Asset Management L.P.",
@@ -190,7 +190,7 @@
    "sharesHeld": "34,213",
    "sharesChange": "34,213",
    "sharesChangePCT": "New",
-   "marketValue": "$354"
+   "marketValue": "$332"
   },
   {
    "ownerName": "Woodline Partners Lp",
@@ -198,7 +198,7 @@
    "sharesHeld": "33,522",
    "sharesChange": "33,522",
    "sharesChangePCT": "New",
-   "marketValue": "$347"
+   "marketValue": "$325"
   },
   {
    "ownerName": "Stevens Capital Partners",
@@ -206,7 +206,7 @@
    "sharesHeld": "30,674",
    "sharesChange": "2,527",
    "sharesChangePCT": "8.978%",
-   "marketValue": "$318"
+   "marketValue": "$298"
   },
   {
    "ownerName": "Hrt Financial Lp",
@@ -214,7 +214,7 @@
    "sharesHeld": "28,936",
    "sharesChange": "28,936",
    "sharesChangePCT": "New",
-   "marketValue": "$300"
+   "marketValue": "$281"
   },
   {
    "ownerName": "Susquehanna International Group, Llp",
@@ -222,7 +222,7 @@
    "sharesHeld": "24,798",
    "sharesChange": "-13,328",
    "sharesChangePCT": "-34.958%",
-   "marketValue": "$257"
+   "marketValue": "$241"
   },
   {
    "ownerName": "Squarepoint Ops Llc",
@@ -230,7 +230,7 @@
    "sharesHeld": "15,118",
    "sharesChange": "15,118",
    "sharesChangePCT": "New",
-   "marketValue": "$157"
+   "marketValue": "$147"
   },
   {
    "ownerName": "Nomura Holdings Inc",
@@ -238,7 +238,7 @@
    "sharesHeld": "15,001",
    "sharesChange": "-27,100",
    "sharesChangePCT": "-64.369%",
-   "marketValue": "$155"
+   "marketValue": "$146"
   },
   {
    "ownerName": "Acadian Asset Management Llc",
@@ -246,7 +246,7 @@
    "sharesHeld": "12,573",
    "sharesChange": "12,573",
    "sharesChangePCT": "New",
-   "marketValue": "$130"
+   "marketValue": "$122"
   },
   {
    "ownerName": "State Street Corp",
@@ -254,7 +254,7 @@
    "sharesHeld": "11,400",
    "sharesChange": "11,400",
    "sharesChangePCT": "New",
-   "marketValue": "$118"
+   "marketValue": "$111"
   },
   {
    "ownerName": "Goldman Sachs Group Inc",
@@ -262,7 +262,7 @@
    "sharesHeld": "10,946",
    "sharesChange": "-157,787",
    "sharesChangePCT": "-93.513%",
-   "marketValue": "$113"
+   "marketValue": "$106"
   },
   {
    "ownerName": "Virtu Financial Llc",
@@ -270,7 +270,7 @@
    "sharesHeld": "10,898",
    "sharesChange": "10,898",
    "sharesChangePCT": "New",
-   "marketValue": "$113"
+   "marketValue": "$106"
   },
   {
    "ownerName": "Wells Fargo & Company/Mn",
@@ -278,7 +278,7 @@
    "sharesHeld": "10,000",
    "sharesChange": "0",
    "sharesChangePCT": "0%",
-   "marketValue": "$104"
+   "marketValue": "$97"
   },
   {
    "ownerName": "Ubs Group Ag",
@@ -286,7 +286,7 @@
    "sharesHeld": "9,219",
    "sharesChange": "-27,821",
    "sharesChangePCT": "-75.111%",
-   "marketValue": "$96"
+   "marketValue": "$89"
   },
   {
    "ownerName": "Exoduspoint Capital Management, Lp",
@@ -294,7 +294,7 @@
    "sharesHeld": "8,855",
    "sharesChange": "8,855",
    "sharesChangePCT": "New",
-   "marketValue": "$92"
+   "marketValue": "$86"
   },
   {
    "ownerName": "Hurricane Capital Advisors Llc",
@@ -302,7 +302,7 @@
    "sharesHeld": "6,000",
    "sharesChange": "5,725",
    "sharesChangePCT": "2081.818%",
-   "marketValue": "$62"
+   "marketValue": "$58"
   },
   {
    "ownerName": "Quantbot Technologies Lp",
@@ -310,7 +310,7 @@
    "sharesHeld": "4,285",
    "sharesChange": "4,285",
    "sharesChangePCT": "New",
-   "marketValue": "$44"
+   "marketValue": "$42"
   },
   {
    "ownerName": "Blackrock, Inc.",
@@ -318,7 +318,7 @@
    "sharesHeld": "1,448",
    "sharesChange": "1,448",
    "sharesChangePCT": "New",
-   "marketValue": "$15"
+   "marketValue": "$14"
   },
   {
    "ownerName": "Simplex Trading, Llc",
@@ -334,7 +334,7 @@
    "sharesHeld": "772",
    "sharesChange": "772",
    "sharesChangePCT": "New",
-   "marketValue": "$8"
+   "marketValue": "$7"
   },
   {
    "ownerName": "Quarry Lp",
@@ -366,7 +366,7 @@
    "sharesHeld": "50",
    "sharesChange": "50",
    "sharesChangePCT": "New",
-   "marketValue": "$1"
+   "marketValue": "$0"
   },
   {
    "ownerName": "Corecap Advisors, Llc",
