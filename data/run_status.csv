@@ -1963,3 +1963,29 @@ social.reddit,skip,blocked,2026-12-04T19:30:29,2026-12-04 19:30
 borrow.iborrowdesk,skip,unreachable,2026-12-04T19:30:34,2026-12-04 19:30
 analysts.yahoo,ok,PT mean 34.1,2026-12-04T19:30:34,2026-12-04 19:30
 news.google_rss,ok,200 items,2026-12-04T19:30:35,2026-12-04 19:30
+prices.yahoo,ok,483 rows,2026-12-05T10:13:39,2026-12-05 10:14
+prices.stooq,skip,empty/blocked,2026-12-05T10:13:39,2026-12-05 10:14
+prices.nasdaq,ok,483 rows,2026-12-05T10:13:40,2026-12-05 10:14
+prices.peers,ok,483 rows,2026-12-05T10:13:41,2026-12-05 10:14
+prices.intraday_1m,ok,7 days,2026-12-05T10:13:41,2026-12-05 10:14
+finra.regsho_daily,ok,"+16 days, total 281",2026-12-05T10:13:42,2026-12-05 10:14
+finra.otc_weekly,ok,244 rows since 2026-08-27; latest week 2026-10-26,2026-12-05T10:13:42,2026-12-05 10:14
+finra.otc_monthly,ok,8 rows,2026-12-05T10:13:43,2026-12-05 10:14
+finra.short_interest,ok,latest 2026-11-13,2026-12-05T10:13:43,2026-12-05 10:14
+sec.edgar_filings,ok,110 filings; latest 2026-12-04,2026-12-05T10:13:43,2026-12-05 10:14
+sec.form4,ok,no new Form 4,2026-12-05T10:13:43,2026-12-05 10:14
+sec.edgar_events,ok,no new docs,2026-12-05T10:13:43,2026-12-05 10:14
+sec.13f,ok,23 hits; nothing new,2026-12-05T10:14:00,2026-12-05 10:14
+sec.ftd,ok,fetched ['202611a']; +4 rows,2026-12-05T10:14:02,2026-12-05 10:14
+sec.shares,ok,"latest 16,874,089 as of 2025-12-31",2026-12-05T10:14:03,2026-12-05 10:14
+nasdaq.circuit_breaker,ok,+2 days; in effect [],2026-12-05T10:14:04,2026-12-05 10:14
+nasdaq.threshold,ok,+2 days; on list [],2026-12-05T10:14:06,2026-12-05 10:14
+nasdaq.institutional,ok,inst own 16.36%; holders 53,2026-12-05T10:14:07,2026-12-05 10:14
+nasdaq.insiders,ok,23 rows,2026-12-05T10:14:10,2026-12-05 10:14
+nasdaq.short_interest,ok,23 rows,2026-12-05T10:14:11,2026-12-05 10:14
+options.yahoo,ok,OI C1546/P102,2026-12-05T10:14:12,2026-12-05 10:14
+social.stocktwits,ok,watch 4068; +0 msgs,2026-12-05T10:14:12,2026-12-05 10:14
+social.reddit,skip,blocked,2026-12-05T10:14:12,2026-12-05 10:14
+borrow.iborrowdesk,skip,unreachable,2026-12-05T10:14:17,2026-12-05 10:14
+analysts.yahoo,ok,PT mean 34.1,2026-12-05T10:14:17,2026-12-05 10:14
+news.google_rss,ok,200 items,2026-12-05T10:14:18,2026-12-05 10:14
