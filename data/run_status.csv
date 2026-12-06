@@ -1,20 +1,4 @@
 source,status,note,ts,run_ts
-prices.yahoo,ok,454 rows,2026-10-26T02:21:58,2026-10-26 02:28
-prices.stooq,fail,'DataFrame' object has no attribute 'date',2026-10-26T02:22:00,2026-10-26 02:28
-prices.nasdaq,ok,454 rows,2026-10-26T02:22:04,2026-10-26 02:28
-prices.peers,ok,454 rows,2026-10-26T02:22:05,2026-10-26 02:28
-prices.intraday_1m,ok,7 days,2026-10-26T02:22:06,2026-10-26 02:28
-finra.regsho_daily,ok,"+252 days, total 252",2026-10-26T02:22:19,2026-10-26 02:28
-finra.otc_weekly,ok,1899 rows since 2025-01-01; latest week 2026-09-14,2026-10-26T02:22:21,2026-10-26 02:28
-finra.otc_monthly,ok,40 rows,2026-10-26T02:22:22,2026-10-26 02:28
-finra.short_interest,ok,latest 2026-09-30,2026-10-26T02:22:24,2026-10-26 02:28
-sec.edgar_filings,fail,'NoneType' object has no attribute 'json',2026-10-26T02:22:25,2026-10-26 02:28
-sec.form4,ok,no new Form 4,2026-10-26T02:22:25,2026-10-26 02:28
-sec.edgar_events,ok,no new docs,2026-10-26T02:22:25,2026-10-26 02:28
-sec.13f,ok,0 hits; nothing new,2026-10-26T02:22:26,2026-10-26 02:28
-sec.ftd,ok,no new period files,2026-10-26T02:22:45,2026-10-26 02:28
-sec.shares,fail,'NoneType' object has no attribute 'json',2026-10-26T02:22:45,2026-10-26 02:28
-nasdaq.circuit_breaker,ok,+19 days; triggered [],2026-10-26T02:25:16,2026-10-26 02:28
 nasdaq.threshold,ok,up to date,2026-10-26T02:27:55,2026-10-26 02:28
 nasdaq.institutional,ok,inst own 8.04%; holders 40,2026-10-26T02:27:58,2026-10-26 02:28
 nasdaq.insiders,ok,14 rows,2026-10-26T02:28:02,2026-10-26 02:28
@@ -1989,3 +1973,29 @@ social.reddit,skip,blocked,2026-12-05T10:14:12,2026-12-05 10:14
 borrow.iborrowdesk,skip,unreachable,2026-12-05T10:14:17,2026-12-05 10:14
 analysts.yahoo,ok,PT mean 34.1,2026-12-05T10:14:17,2026-12-05 10:14
 news.google_rss,ok,200 items,2026-12-05T10:14:18,2026-12-05 10:14
+prices.yahoo,ok,483 rows,2026-12-06T09:54:53,2026-12-06 09:55
+prices.stooq,skip,empty/blocked,2026-12-06T09:54:54,2026-12-06 09:55
+prices.nasdaq,ok,483 rows,2026-12-06T09:54:57,2026-12-06 09:55
+prices.peers,ok,483 rows,2026-12-06T09:54:58,2026-12-06 09:55
+prices.intraday_1m,ok,7 days,2026-12-06T09:54:58,2026-12-06 09:55
+finra.regsho_daily,ok,"+15 days, total 281",2026-12-06T09:54:59,2026-12-06 09:55
+finra.otc_weekly,ok,244 rows since 2026-08-27; latest week 2026-10-26,2026-12-06T09:54:59,2026-12-06 09:55
+finra.otc_monthly,ok,8 rows,2026-12-06T09:55:00,2026-12-06 09:55
+finra.short_interest,ok,latest 2026-11-13,2026-12-06T09:55:00,2026-12-06 09:55
+sec.edgar_filings,ok,110 filings; latest 2026-12-04,2026-12-06T09:55:00,2026-12-06 09:55
+sec.form4,ok,no new Form 4,2026-12-06T09:55:00,2026-12-06 09:55
+sec.edgar_events,ok,no new docs,2026-12-06T09:55:00,2026-12-06 09:55
+sec.13f,ok,362 hits; nothing new,2026-12-06T09:55:02,2026-12-06 09:55
+sec.ftd,ok,fetched ['202611a']; +4 rows,2026-12-06T09:55:05,2026-12-06 09:55
+sec.shares,ok,"latest 16,874,089 as of 2025-12-31",2026-12-06T09:55:05,2026-12-06 09:55
+nasdaq.circuit_breaker,ok,+2 days; in effect [],2026-12-06T09:55:06,2026-12-06 09:55
+nasdaq.threshold,ok,+2 days; on list [],2026-12-06T09:55:07,2026-12-06 09:55
+nasdaq.institutional,ok,inst own 16.36%; holders 53,2026-12-06T09:55:11,2026-12-06 09:55
+nasdaq.insiders,ok,23 rows,2026-12-06T09:55:15,2026-12-06 09:55
+nasdaq.short_interest,ok,23 rows,2026-12-06T09:55:16,2026-12-06 09:55
+options.yahoo,ok,OI C1546/P102,2026-12-06T09:55:17,2026-12-06 09:55
+social.stocktwits,ok,watch 4089; +0 msgs,2026-12-06T09:55:17,2026-12-06 09:55
+social.reddit,skip,blocked,2026-12-06T09:55:17,2026-12-06 09:55
+borrow.iborrowdesk,skip,unreachable,2026-12-06T09:55:22,2026-12-06 09:55
+analysts.yahoo,ok,PT mean 34.1,2026-12-06T09:55:22,2026-12-06 09:55
+news.google_rss,ok,200 items,2026-12-06T09:55:23,2026-12-06 09:55
