@@ -1,7 +1,7 @@
 {
  "meta": {
   "symbol": "PRE",
-  "built_at": "2026-12-11 17:41 UTC",
+  "built_at": "2026-12-12 03:55 UTC",
   "last_trade_date": "2026-12-11",
   "shares_a": 15356748,
   "sources": [
@@ -9,178 +9,178 @@
     "source": "prices.yahoo",
     "status": "ok",
     "note": "488 rows",
-    "ts": "2026-12-11T17:40:10"
+    "ts": "2026-12-12T03:51:06"
    },
    {
     "source": "prices.stooq",
     "status": "skip",
     "note": "empty/blocked",
-    "ts": "2026-12-11T17:40:11"
+    "ts": "2026-12-12T03:55:15"
    },
    {
     "source": "prices.nasdaq",
     "status": "ok",
-    "note": "487 rows",
-    "ts": "2026-12-11T17:40:14"
+    "note": "488 rows",
+    "ts": "2026-12-12T03:55:17"
    },
    {
     "source": "prices.peers",
     "status": "ok",
     "note": "488 rows",
-    "ts": "2026-12-11T17:40:14"
+    "ts": "2026-12-12T03:55:17"
    },
    {
     "source": "prices.intraday_1m",
     "status": "ok",
     "note": "7 days",
-    "ts": "2026-12-11T17:40:14"
+    "ts": "2026-12-12T03:55:17"
    },
    {
     "source": "finra.regsho_daily",
     "status": "ok",
-    "note": "+15 days, total 285",
-    "ts": "2026-12-11T17:40:15"
+    "note": "+16 days, total 286",
+    "ts": "2026-12-12T03:55:18"
    },
    {
     "source": "finra.otc_weekly",
     "status": "ok",
     "note": "242 rows since 2026-09-03; latest week 2026-11-02",
-    "ts": "2026-12-11T17:40:16"
+    "ts": "2026-12-12T03:55:19"
    },
    {
     "source": "finra.otc_monthly",
     "status": "ok",
     "note": "8 rows",
-    "ts": "2026-12-11T17:40:16"
+    "ts": "2026-12-12T03:55:19"
    },
    {
     "source": "finra.short_interest",
     "status": "ok",
     "note": "latest 2026-11-30",
-    "ts": "2026-12-11T17:40:16"
+    "ts": "2026-12-12T03:55:19"
    },
    {
     "source": "sec.edgar_filings",
     "status": "ok",
     "note": "111 filings; latest 2026-12-09",
-    "ts": "2026-12-11T17:40:17"
+    "ts": "2026-12-12T03:55:19"
    },
    {
     "source": "sec.form4",
     "status": "ok",
     "note": "no new Form 4",
-    "ts": "2026-12-11T17:40:17"
+    "ts": "2026-12-12T03:55:19"
    },
    {
     "source": "sec.edgar_events",
     "status": "ok",
     "note": "no new docs",
-    "ts": "2026-12-11T17:40:17"
+    "ts": "2026-12-12T03:55:19"
    },
    {
     "source": "sec.13f",
     "status": "ok",
     "note": "362 hits; nothing new",
-    "ts": "2026-12-11T17:40:20"
+    "ts": "2026-12-12T03:55:23"
    },
    {
     "source": "sec.ftd",
     "status": "ok",
     "note": "fetched ['202611a']; +4 rows",
-    "ts": "2026-12-11T17:40:23"
+    "ts": "2026-12-12T03:55:25"
    },
    {
     "source": "sec.shares",
     "status": "ok",
     "note": "latest 16,874,089 as of 2025-12-31",
-    "ts": "2026-12-11T17:40:23"
+    "ts": "2026-12-12T03:55:25"
    },
    {
     "source": "nasdaq.circuit_breaker",
     "status": "ok",
     "note": "+2 days; in effect []",
-    "ts": "2026-12-11T17:40:25"
+    "ts": "2026-12-12T03:55:27"
    },
    {
     "source": "nasdaq.threshold",
     "status": "ok",
     "note": "+1 days; on list []",
-    "ts": "2026-12-11T17:40:26"
+    "ts": "2026-12-12T03:55:28"
    },
    {
     "source": "nasdaq.institutional",
     "status": "ok",
     "note": "inst own 16.36%; holders 53",
-    "ts": "2026-12-11T17:41:11"
+    "ts": "2026-12-12T03:55:30"
    },
    {
     "source": "nasdaq.insiders",
     "status": "ok",
     "note": "24 rows",
-    "ts": "2026-12-11T17:41:13"
+    "ts": "2026-12-12T03:55:33"
    },
    {
     "source": "nasdaq.short_interest",
     "status": "ok",
     "note": "24 rows",
-    "ts": "2026-12-11T17:41:14"
+    "ts": "2026-12-12T03:55:34"
    },
    {
     "source": "options.yahoo",
     "status": "ok",
     "note": "OI C1548/P114",
-    "ts": "2026-12-11T17:41:15"
+    "ts": "2026-12-12T03:55:34"
    },
    {
     "source": "social.stocktwits",
     "status": "ok",
-    "note": "watch 4369; +1 msgs",
-    "ts": "2026-12-11T17:41:15"
+    "note": "watch 4378; +0 msgs",
+    "ts": "2026-12-12T03:55:34"
    },
    {
     "source": "social.reddit",
     "status": "skip",
     "note": "blocked",
-    "ts": "2026-12-11T17:41:15"
+    "ts": "2026-12-12T03:55:34"
    },
    {
     "source": "borrow.iborrowdesk",
     "status": "skip",
     "note": "unreachable",
-    "ts": "2026-12-11T17:41:20"
+    "ts": "2026-12-12T03:55:40"
    },
    {
     "source": "analysts.yahoo",
     "status": "ok",
     "note": "PT mean 34.1",
-    "ts": "2026-12-11T17:41:21"
+    "ts": "2026-12-12T03:55:40"
    },
    {
     "source": "news.google_rss",
     "status": "ok",
     "note": "200 items",
-    "ts": "2026-12-11T17:41:22"
+    "ts": "2026-12-12T03:55:41"
    }
   ],
   "baseline_ats_pct": 24.1
  },
  "kpis": {
-  "close": 9.17,
-  "ret_pct": -2.24,
-  "volume": 76692,
-  "vol_x_adv20": 0.21,
-  "turnover_pct": 0.5,
-  "close_vs_vwap_pct": -1.27,
-  "last30_pct": 0.0,
-  "offexch_pct": null,
-  "short_pct": null,
+  "close": 9.21,
+  "ret_pct": -1.81,
+  "volume": 176800,
+  "vol_x_adv20": 0.47,
+  "turnover_pct": 1.15,
+  "close_vs_vwap_pct": -0.4,
+  "last30_pct": 31.5,
+  "offexch_pct": 31.8,
+  "short_pct": 73.7,
   "si": 687098,
   "si_date": "2026-11-30",
   "dtc": 1.3,
   "inst_pct": 14.6,
   "nq_inst_pct": "16.36%",
-  "rsi": 31.8,
-  "dist_ma50": -41.1,
+  "rsi": 32.0,
+  "dist_ma50": -40.8,
   "ma50": 15.57,
   "ma200": 18.72,
   "stage": "B 主跌",
@@ -190,66 +190,66 @@
   "date": "2026-12-11",
   "open": 9.43,
   "high": 9.84,
-  "low": 9.11,
-  "close": 9.17,
-  "volume": 76692,
+  "low": 9.06,
+  "close": 9.21,
+  "volume": 176800,
   "source": "yahoo",
-  "ret_pct": -2.24,
-  "turnover_pct": 0.5,
+  "ret_pct": -1.81,
+  "turnover_pct": 1.15,
   "adv20": 373855.0,
-  "vol_x_adv20": 0.21,
-  "close_pos": 0.08,
+  "vol_x_adv20": 0.47,
+  "close_pos": 0.19,
   "gap_pct": 0.53,
-  "intraday_pct": -2.76,
+  "intraday_pct": -2.33,
   "ma20": 10.94,
   "ma50": 15.57,
   "ma200": 18.72,
-  "rsi14": 31.8,
+  "rsi14": 32.0,
   "pct_b": 0.31,
-  "dist_ma50_pct": -41.1,
+  "dist_ma50_pct": -40.8,
   "dist_day": 0,
   "acc_day": 0,
-  "vwap": 9.29,
-  "close_vs_vwap_pct": -1.27,
-  "first30_pct": 1.3,
-  "last30_pct": 0.0,
-  "last60_pct": 0.0,
+  "vwap": 9.25,
+  "close_vs_vwap_pct": -0.4,
+  "first30_pct": 0.6,
+  "last30_pct": 31.5,
+  "last60_pct": 39.0,
   "max_1m_vol": 15779.0,
   "max_1m_time": "11:28",
-  "minutes_traded": 39.0,
-  "vol_1m_sum": 76251.0,
-  "short": null,
-  "short_exempt": null,
-  "offexch_total": null,
-  "short_pct": null,
-  "offexch_pct": null,
+  "minutes_traded": 128.0,
+  "vol_1m_sum": 160499.0,
+  "short": 41469.21,
+  "short_exempt": 0.0,
+  "offexch_total": 56237.03,
+  "short_pct": 73.7,
+  "offexch_pct": 31.8,
   "in_effect": 0.0,
   "triggered_today": 0.0,
   "trigger_time": null,
   "on_threshold_list": null,
-  "flags": ""
+  "flags": "卖空占比高→做市商供货|尾盘集中"
  },
  "scorecard": {
   "stage": "B 主跌",
   "passed": 5,
-  "near": 1,
+  "near": 0,
   "total": 12,
   "items": [
    {
     "id": 1,
     "name": "价格 vs 价值锚",
-    "value": "$9.17",
+    "value": "$9.21",
     "target": "≤ $17.20（管理层/增发价带 +5%）",
     "pass": true,
-    "note": "EV/收入 ≈ 0.14x FY26E（净现金按 6/30 $109M，FY26E 收入 $220M）"
+    "note": "EV/收入 ≈ 0.15x FY26E（净现金按 6/30 $109M，FY26E 收入 $220M）"
    },
    {
     "id": 2,
     "name": "超卖程度",
-    "value": "RSI 31.8 / %B 0.31 / 距50日线 -41.1%",
+    "value": "RSI 32.0 / %B 0.31 / 距50日线 -40.8%",
     "target": "RSI<25 或 %B<−0.2",
     "pass": false,
-    "note": "接近"
+    "note": ""
    },
    {
     "id": 3,
@@ -262,7 +262,7 @@
    {
     "id": 4,
     "name": "缩量枯竭（近 3 日）",
-    "value": "倍数 0.5, 0.78, 0.21",
+    "value": "倍数 0.5, 0.78, 0.47",
     "target": "连续 3 日 <0.6 倍均量且不创新低",
     "pass": false,
     "note": ""
@@ -270,7 +270,7 @@
    {
     "id": 5,
     "name": "下跌日收盘 vs VWAP（近 5 个下跌日）",
-    "value": "均值 -1.27%",
+    "value": "均值 -1.09%",
     "target": "≥ 0%（卖方收盘前卖完）",
     "pass": false,
     "note": ""
@@ -286,7 +286,7 @@
    {
     "id": 7,
     "name": "下跌日卖空占场外（近 5 个下跌日）",
-    "value": "均值 65.1%",
+    "value": "均值 66.9%",
     "target": "≥ 50%（空头/做市商主导，可回补）",
     "pass": true,
     "note": "低=多头在卖"
@@ -318,7 +318,7 @@
    {
     "id": 11,
     "name": "板块（近 10 日）",
-    "value": "HIMS -12.6% / IWM -3.1% / XBI -0.5%",
+    "value": "HIMS -13.9% / IWM -3.8% / XBI -1.4%",
     "target": "同行未显著下跌",
     "pass": false,
     "note": ""
@@ -342,14 +342,14 @@
    "权证强制行权线": 21.6,
    "公司 2026 回购均价": 20.5,
    "卢煜明换股成本": 13.5,
-   "8/18 以来成交 VWAP": 17.78
+   "8/18 以来成交 VWAP": 17.74
   }
  },
  "participants": [
   {
    "group": "散户 / 活跃交易者",
    "signal": "Stocktwits 近 7 日消息 / 关注数",
-   "value": "1 条 / 4369",
+   "value": "1 条 / 4378",
    "reading": "沉默=无追涨盘也无接盘；放量讨论+下跌=投降",
    "source": "Stocktwits API",
    "asof": "2026-12-11"
@@ -365,7 +365,7 @@
   {
    "group": "做市商 / 高频",
    "signal": "最新日卖空占场外成交",
-   "value": "None%",
+   "value": "73.7%",
    "reading": ">55% 做市商在给买单供货；<35% 多头主动卖",
    "source": "FINRA Reg SHO 日度",
    "asof": "2026-12-11"
@@ -397,7 +397,7 @@
   {
    "group": "机构（暗池 / 大宗）",
    "signal": "最新日场外占比",
-   "value": "None%",
+   "value": "31.8%",
    "reading": ">55% 疑似协议大宗",
    "source": "FINRA Reg SHO 日度",
    "asof": "2026-12-11"
@@ -416,7 +416,7 @@
    "value": "16.36%",
    "reading": "低=卖方在不申报层",
    "source": "api.nasdaq.com",
-   "asof": "2026-12-11"
+   "asof": "2026-12-12"
   },
   {
    "group": "空头",
@@ -480,7 +480,7 @@
    "value": "$34.1（15.0–54.0）· 强买1.0/买6.0/持0.0/卖0.0",
    "reading": "初评日往往放量一日即耗尽",
    "source": "Yahoo",
-   "asof": "2026-12-11"
+   "asof": "2026-12-12"
   },
   {
    "group": "卖方 / 分析师",
@@ -496,7 +496,7 @@
    "value": "1548 / 114 张",
    "reading": "对冲股数上限 =(C+P)×100；小=无衍生品驱动",
    "source": "Yahoo 期权链",
-   "asof": "2026-12-11"
+   "asof": "2026-12-12"
   }
  ],
  "daily": [
@@ -10086,39 +10086,39 @@
   {
    "date": "2026-12-11",
    "open": 9.430000305175781,
-   "high": 9.842499732971191,
-   "low": 9.111000061035156,
-   "close": 9.170000076293945,
-   "volume": 76692,
-   "ret_pct": -2.24,
-   "turnover_pct": 0.5,
-   "vol_x_adv20": 0.21,
-   "close_pos": 0.08,
+   "high": 9.843000411987305,
+   "low": 9.0649995803833,
+   "close": 9.210000038146973,
+   "volume": 176800,
+   "ret_pct": -1.81,
+   "turnover_pct": 1.15,
+   "vol_x_adv20": 0.47,
+   "close_pos": 0.19,
    "gap_pct": 0.53,
-   "intraday_pct": -2.76,
+   "intraday_pct": -2.33,
    "ma20": 10.94,
    "ma50": 15.57,
    "ma200": 18.72,
-   "rsi14": 31.8,
+   "rsi14": 32.0,
    "pct_b": 0.31,
-   "vwap": 9.288,
-   "close_vs_vwap_pct": -1.27,
-   "first30_pct": 1.3,
-   "last30_pct": 0.0,
+   "vwap": 9.247,
+   "close_vs_vwap_pct": -0.4,
+   "first30_pct": 0.6,
+   "last30_pct": 31.5,
    "max_1m_vol": 15779.0,
    "max_1m_time": "11:28",
-   "short": null,
-   "short_exempt": null,
-   "offexch_total": null,
-   "short_pct": null,
-   "offexch_pct": null,
+   "short": 41469.206185,
+   "short_exempt": 0.0,
+   "offexch_total": 56237.033574,
+   "short_pct": 73.7,
+   "offexch_pct": 31.8,
    "in_effect": 0.0,
    "triggered_today": 0.0,
    "trigger_time": null,
    "on_threshold_list": null,
    "acc_day": 0,
    "dist_day": 0,
-   "flags": ""
+   "flags": "卖空占比高→做市商供货|尾盘集中"
   }
  ],
  "weekly": [
@@ -12206,10 +12206,18 @@
    "puts_oi": 114,
    "calls_vol": 95,
    "puts_vol": 16
+  },
+  {
+   "date": "2026-12-12",
+   "expiry": "TOTAL",
+   "calls_oi": 1548,
+   "puts_oi": 114,
+   "calls_vol": 95,
+   "puts_vol": 17
   }
  ],
  "options_top": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "top": [
    {
     "expiry": "2027-08-20",
@@ -12997,6 +13005,12 @@
    "st_msgs": 1,
    "reddit_posts": 0,
    "st_watchlist": 4369.0
+  },
+  {
+   "date": "2026-12-12",
+   "st_msgs": 0,
+   "reddit_posts": 0,
+   "st_watchlist": 4378.0
   }
  ],
  "stocktwits_recent": [
@@ -13860,11 +13874,11 @@
   ]
  },
  "nasdaq_inst": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "summary": {
    "SharesOutstandingPCT": "16.36%",
    "ShareoutstandingTotal": "16",
-   "TotalHoldingsValue": "$24"
+   "TotalHoldingsValue": "$23"
   },
   "active_positions": [
    {
@@ -13907,7 +13921,7 @@
     "sharesHeld": "401,150",
     "sharesChange": "165,350",
     "sharesChangePCT": "70.123%",
-    "marketValue": "$3,763"
+    "marketValue": "$3,695"
    },
    {
     "ownerName": "Ameriprise Financial Inc",
@@ -13915,7 +13929,7 @@
     "sharesHeld": "200,167",
     "sharesChange": "200,167",
     "sharesChangePCT": "New",
-    "marketValue": "$1,878"
+    "marketValue": "$1,844"
    },
    {
     "ownerName": "Pillsbury Lake Capital Llc",
@@ -13923,7 +13937,7 @@
     "sharesHeld": "190,545",
     "sharesChange": "190,545",
     "sharesChangePCT": "New",
-    "marketValue": "$1,787"
+    "marketValue": "$1,755"
    },
    {
     "ownerName": "Millennium Management Llc",
@@ -13931,7 +13945,7 @@
     "sharesHeld": "169,805",
     "sharesChange": "43,719",
     "sharesChangePCT": "34.674%",
-    "marketValue": "$1,593"
+    "marketValue": "$1,564"
    },
    {
     "ownerName": "4D Advisors, Llc",
@@ -13939,7 +13953,7 @@
     "sharesHeld": "165,000",
     "sharesChange": "165,000",
     "sharesChangePCT": "New",
-    "marketValue": "$1,548"
+    "marketValue": "$1,520"
    },
    {
     "ownerName": "Marshall Wace, Llp",
@@ -13947,7 +13961,7 @@
     "sharesHeld": "157,489",
     "sharesChange": "110,162",
     "sharesChangePCT": "232.768%",
-    "marketValue": "$1,477"
+    "marketValue": "$1,450"
    },
    {
     "ownerName": "Jane Street Group, Llc",
@@ -13955,7 +13969,7 @@
     "sharesHeld": "135,335",
     "sharesChange": "-89,758",
     "sharesChangePCT": "-39.876%",
-    "marketValue": "$1,269"
+    "marketValue": "$1,246"
    },
    {
     "ownerName": "Walleye Capital Llc",
@@ -13963,7 +13977,7 @@
     "sharesHeld": "125,880",
     "sharesChange": "125,880",
     "sharesChangePCT": "New",
-    "marketValue": "$1,181"
+    "marketValue": "$1,159"
    },
    {
     "ownerName": "Point72 Asset Management, L.P.",
@@ -13971,7 +13985,7 @@
     "sharesHeld": "98,464",
     "sharesChange": "98,464",
     "sharesChangePCT": "New",
-    "marketValue": "$924"
+    "marketValue": "$907"
    },
    {
     "ownerName": "Citadel Advisors Llc",
@@ -13979,7 +13993,7 @@
     "sharesHeld": "96,109",
     "sharesChange": "79,922",
     "sharesChangePCT": "493.742%",
-    "marketValue": "$902"
+    "marketValue": "$885"
    },
    {
     "ownerName": "Two Sigma Investments, Lp",
@@ -13987,7 +14001,7 @@
     "sharesHeld": "87,286",
     "sharesChange": "87,286",
     "sharesChangePCT": "New",
-    "marketValue": "$819"
+    "marketValue": "$804"
    },
    {
     "ownerName": "Xtx Topco Ltd",
@@ -13995,7 +14009,7 @@
     "sharesHeld": "81,903",
     "sharesChange": "51,418",
     "sharesChangePCT": "168.667%",
-    "marketValue": "$768"
+    "marketValue": "$754"
    },
    {
     "ownerName": "Prelude Capital Management, Llc",
@@ -14003,7 +14017,7 @@
     "sharesHeld": "79,086",
     "sharesChange": "79,086",
     "sharesChangePCT": "New",
-    "marketValue": "$742"
+    "marketValue": "$728"
    },
    {
     "ownerName": "Qube Research & Technologies Ltd",
@@ -14011,7 +14025,7 @@
     "sharesHeld": "75,055",
     "sharesChange": "51,245",
     "sharesChangePCT": "215.225%",
-    "marketValue": "$704"
+    "marketValue": "$691"
    },
    {
     "ownerName": "Potrero Capital Research Llc",
@@ -14019,7 +14033,7 @@
     "sharesHeld": "64,943",
     "sharesChange": "64,943",
     "sharesChangePCT": "New",
-    "marketValue": "$609"
+    "marketValue": "$598"
    },
    {
     "ownerName": "Bank Of America Corp /De/",
@@ -14027,7 +14041,7 @@
     "sharesHeld": "56,110",
     "sharesChange": "56,110",
     "sharesChangePCT": "New",
-    "marketValue": "$526"
+    "marketValue": "$517"
    },
    {
     "ownerName": "Fortress Private Ledger, Llc",
@@ -14035,7 +14049,7 @@
     "sharesHeld": "50,282",
     "sharesChange": "50,282",
     "sharesChangePCT": "New",
-    "marketValue": "$472"
+    "marketValue": "$463"
    },
    {
     "ownerName": "Morgan Stanley",
@@ -14043,7 +14057,7 @@
     "sharesHeld": "39,626",
     "sharesChange": "16,183",
     "sharesChangePCT": "69.031%",
-    "marketValue": "$372"
+    "marketValue": "$365"
    },
    {
     "ownerName": "Balyasny Asset Management L.P.",
@@ -14051,7 +14065,7 @@
     "sharesHeld": "34,213",
     "sharesChange": "34,213",
     "sharesChangePCT": "New",
-    "marketValue": "$321"
+    "marketValue": "$315"
    },
    {
     "ownerName": "Woodline Partners Lp",
@@ -14059,7 +14073,7 @@
     "sharesHeld": "33,522",
     "sharesChange": "33,522",
     "sharesChangePCT": "New",
-    "marketValue": "$314"
+    "marketValue": "$309"
    },
    {
     "ownerName": "Stevens Capital Partners",
@@ -14067,7 +14081,7 @@
     "sharesHeld": "30,674",
     "sharesChange": "2,527",
     "sharesChangePCT": "8.978%",
-    "marketValue": "$288"
+    "marketValue": "$283"
    },
    {
     "ownerName": "Hrt Financial Lp",
@@ -14075,7 +14089,7 @@
     "sharesHeld": "28,936",
     "sharesChange": "28,936",
     "sharesChangePCT": "New",
-    "marketValue": "$271"
+    "marketValue": "$267"
    },
    {
     "ownerName": "Susquehanna International Group, Llp",
@@ -14083,7 +14097,7 @@
     "sharesHeld": "24,798",
     "sharesChange": "-13,328",
     "sharesChangePCT": "-34.958%",
-    "marketValue": "$233"
+    "marketValue": "$228"
    },
    {
     "ownerName": "Squarepoint Ops Llc",
@@ -14091,7 +14105,7 @@
     "sharesHeld": "15,118",
     "sharesChange": "15,118",
     "sharesChangePCT": "New",
-    "marketValue": "$142"
+    "marketValue": "$139"
    },
    {
     "ownerName": "Nomura Holdings Inc",
@@ -14099,7 +14113,7 @@
     "sharesHeld": "15,001",
     "sharesChange": "-27,100",
     "sharesChangePCT": "-64.369%",
-    "marketValue": "$141"
+    "marketValue": "$138"
    },
    {
     "ownerName": "Acadian Asset Management Llc",
@@ -14107,7 +14121,7 @@
     "sharesHeld": "12,573",
     "sharesChange": "12,573",
     "sharesChangePCT": "New",
-    "marketValue": "$118"
+    "marketValue": "$116"
    },
    {
     "ownerName": "State Street Corp",
@@ -14115,7 +14129,7 @@
     "sharesHeld": "11,400",
     "sharesChange": "11,400",
     "sharesChangePCT": "New",
-    "marketValue": "$107"
+    "marketValue": "$105"
    },
    {
     "ownerName": "Goldman Sachs Group Inc",
@@ -14123,7 +14137,7 @@
     "sharesHeld": "10,946",
     "sharesChange": "-157,787",
     "sharesChangePCT": "-93.513%",
-    "marketValue": "$103"
+    "marketValue": "$101"
    },
    {
     "ownerName": "Virtu Financial Llc",
@@ -14131,7 +14145,7 @@
     "sharesHeld": "10,898",
     "sharesChange": "10,898",
     "sharesChangePCT": "New",
-    "marketValue": "$102"
+    "marketValue": "$100"
    },
    {
     "ownerName": "Wells Fargo & Company/Mn",
@@ -14139,7 +14153,7 @@
     "sharesHeld": "10,000",
     "sharesChange": "0",
     "sharesChangePCT": "0%",
-    "marketValue": "$94"
+    "marketValue": "$92"
    },
    {
     "ownerName": "Ubs Group Ag",
@@ -14147,7 +14161,7 @@
     "sharesHeld": "9,219",
     "sharesChange": "-27,821",
     "sharesChangePCT": "-75.111%",
-    "marketValue": "$86"
+    "marketValue": "$85"
    },
    {
     "ownerName": "Exoduspoint Capital Management, Lp",
@@ -14155,7 +14169,7 @@
     "sharesHeld": "8,855",
     "sharesChange": "8,855",
     "sharesChangePCT": "New",
-    "marketValue": "$83"
+    "marketValue": "$82"
    },
    {
     "ownerName": "Hurricane Capital Advisors Llc",
@@ -14163,7 +14177,7 @@
     "sharesHeld": "6,000",
     "sharesChange": "5,725",
     "sharesChangePCT": "2081.818%",
-    "marketValue": "$56"
+    "marketValue": "$55"
    },
    {
     "ownerName": "Quantbot Technologies Lp",
@@ -14171,7 +14185,7 @@
     "sharesHeld": "4,285",
     "sharesChange": "4,285",
     "sharesChangePCT": "New",
-    "marketValue": "$40"
+    "marketValue": "$39"
    },
    {
     "ownerName": "Blackrock, Inc.",
@@ -14179,7 +14193,7 @@
     "sharesHeld": "1,448",
     "sharesChange": "1,448",
     "sharesChangePCT": "New",
-    "marketValue": "$14"
+    "marketValue": "$13"
    },
    {
     "ownerName": "Simplex Trading, Llc",
@@ -15999,8 +16013,8 @@
   ],
   "targets": [
    {
-    "date": "2026-12-11",
-    "pt_current": 9.17,
+    "date": "2026-12-12",
+    "pt_current": 9.21,
     "pt_low": 15.0,
     "pt_high": 54.0,
     "pt_mean": 34.1,
@@ -16015,45 +16029,10 @@
  },
  "news": [
   {
-   "date": "2026-11-25",
-   "title": "Form 4 Prenetics Global Ltd: Hoi Chun Lo (CFO) For: 23 November By Investing.com - Investing.com India",
-   "source": "Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3NkSnVYUUZFOWZBcnktYzFEaFByYUtOdlowUUVtbmhoVjUzcFRCaDBsNDRLb1RDb3hQelpmRkFPOHJVWEtiaTlpdDg3UkV4dEZJMGpmcFJxbElVbUt5RzFhMHlIcFhPSGFJWVFRWDNuQ2xjYW5rWGhlQmxOek5EdzlRSW5aX0FhVTNnYVVyR3VLRUpNN1M1UnM4aVlpVnJad1NSb1gtN3hYLU9rdzdQekVHX0F0T3FLU2NlSw?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Prenetics CFO Lo Hoi Chun Buys 12,435 Shares in Two Days - kalkine.com",
-   "source": "kalkine.com",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUXNfZ2lsb1k0OFRLU19QUUpzQkktWWJ0XzkyWlZNR2FHYmlENFhlUHIyQURIVGhaNVJpQl94Y3o5NGg0R0xFSnlsU3lEZFpCX1liS0xPVTlSY3h0LWRGTHNPbnhlelhVQVA2RHBPak5PUTBpMzF6YVhPUm13TXp0cDZFeEVNZjdZMlpmVkVtTHNwZWRURmRSdlNB?oc=5",
-   "query": "Prenetics"
-  },
-  {
    "date": "2026-11-26",
    "title": "(PRE) Risk Channels and Responsive Allocation - Stock Traders Daily",
    "source": "Stock Traders Daily",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWRmWnRaOHlSX1V3WUJQNkZUYmpsbk9haHZTWFdSZmhCQW1MekRtdTJ5MEl5VVJJaHZncUVWR0RFeG4xX05vbDNGaUhXcUpGRzlzSk1ydk1NQVByTkZuYVV0UUtzdmszYTZ4UHVLVU9ycmlwSHdia3ZtQ3Z5cm84a3RnUHdEZGdOTWs5WFpWdDhpbEp4SEgya0h1cE5GVFhZYTBGTHItWFdqZjRZQWNMeGFIeFZoWHJGZjFEd1JWc2JQUQ?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Form 4 Prenetics Global Ltd: Danny Sheng Wu Yeung (Director, CEO) For: 20 November - Investing.com Nigeria",
-   "source": "Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZXppd25xV096blZqeUpDQjR6Ry1ZQnRmS3BPb3pqdjdSSzBuWnU2OUtDV243U2lFdzdORXZJMmY1UzBhU0Q3clp5cDBHUFYwSDNPOWd3dTNreXVpRHdMeXNFQUx1ZjVSSGJMUlVfQTZscVJ1RmVRbnVxQUlaR3pENGVPOU9iTUpfdTZQbEltSVRXeWxaV2hVYUNzbnp4NTExNlJRQlpTNWNYOE9Hai1RMmxDQ2lIQnk2aGZlQjYtX1IwQ1hVeGR1aExhMmQ2MXU0amVOdg?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Form 4 Prenetics Global Ltd: Danny Sheng Wu Yeung (Director, CEO) For: 20 November - Investing.com Canada",
-   "source": "Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdjg2V2ZOY0NLZXJIY0NFOGl5MnRzblBQMzkzMnhKNE01WGRic1BsMHZMZFoxN2w4cGpHX3FSN19yYkNSbVprTmhSZm1fRDRGNXR4dnNSTU5FQnUzakZOSmp1dkFvTWxkQjRWdUU4VFJ3R2ljdFFvLThMUW5iSVpCeXZlUmxlWFotMjFiMWp4bVN1VGtIa25fRHRIY0NHS2Nfb1Z2bU9ZS3dRY013QUVnNG5OMnlPQ0plWE8yRDlfYUxSNG9zRDhDVHBXblRiSWtUWE5UXw?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Form 4 Prenetics Global Ltd: Brian J. Rosin (CFO of IM8 (US) LLC) For: 20 November - Investing.com UK",
-   "source": "Investing.com UK",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbVc0anRjY2ZyQy1udnFCMnVrcURSY0Y5OGoyc1pHclFaVGtBcjFWM2Z4djZOZmNpYnBEekdncjVzcFpycC1EcmVBX1VmTHl5eV9TeGtTOVNNejNab1I5YzZsYl9tUFFZeWNtTVRWMWRlMk9ScVNyM0NrWm1NdllmWHRmVW5PZmMyeWlRYVhSb0lZOTJMTFoyZEMyM1lsR0MyOG9mc21ZTnpzNHhGSDI4WEVKaU5aTG1vLTh6dmtick02bnpBWnpNcWRVV3U1ZnlicGc?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16065,10 +16044,10 @@
   },
   {
    "date": "2026-11-27",
-   "title": "IM8 Is the Answer to Late Nights, Long Flights, and Early Call Times - Rolling Stone",
-   "source": "Rolling Stone",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZmo3SXc0MVZuR0RTM2VhYTZJOWhPOWNjZ1BPZUdKT0RSSHJzUkI2MURMZWhJT3U2dmNsNXotOFJGNWQ4Ym5qVmZ3WFJwcUlMcTZ5MnREV2ZlaF9mY2xLb21SazZqV0NDaGVEQXR2dFMyYXp2aFdhUU4zbzhycml6Z2FRNF9tR0d4ejdHYVpyN1gyZFNSUHlDQ0NManJDV3hFaGczWUxnZW1DVWlBeTA4ZE4xZC03NFF6c2hGR1h2RlFGWm5oNGtR?oc=5",
-   "query": "IM8"
+   "title": "Form 4 Prenetics Global Ltd: Brian J. Rosin (CFO of IM8 (US) LLC) For: 20 November - Investing.com UK",
+   "source": "Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbVc0anRjY2ZyQy1udnFCMnVrcURSY0Y5OGoyc1pHclFaVGtBcjFWM2Z4djZOZmNpYnBEekdncjVzcFpycC1EcmVBX1VmTHl5eV9TeGtTOVNNejNab1I5YzZsYl9tUFFZeWNtTVRWMWRlMk9ScVNyM0NrWm1NdllmWHRmVW5PZmMyeWlRYVhSb0lZOTJMTFoyZEMyM1lsR0MyOG9mc21ZTnpzNHhGSDI4WEVKaU5aTG1vLTh6dmtick02bnpBWnpNcWRVV3U1ZnlicGc?oc=5",
+   "query": "Prenetics"
   },
   {
    "date": "2026-11-27",
@@ -16078,17 +16057,31 @@
    "query": "IM8"
   },
   {
-   "date": "2026-11-30",
-   "title": "Prenetics stock initiated at Buy by TD Cowen with $15 price target - Investing.com",
-   "source": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV1FKeGV1ZVJsRS0xVTB6Q2NrVlJsYk5sOGsxZUxsZ2ljbGJnbXZfeUxFbENJemFZY21yQVJ5Mk5tdHg1XzlTZVczVV9KQmhxaFYwbFk0eEh6cUpYUWZEdlZocFp0a1hsbktIUEJxb2puRzBxWjV4bzBNemFuVFBPQjVvNzNPYml5YmJxNVVhczg1S2xZQW5TZ0VqRnVFQmxuQ25fd0pOUzVRUkhheFRUMzBzeF9vNWFyTjBEejE3bmNnUzA?oc=5",
-   "query": "Prenetics"
+   "date": "2026-11-27",
+   "title": "IM8 Is the Answer to Late Nights, Long Flights, and Early Call Times - Rolling Stone",
+   "source": "Rolling Stone",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZmo3SXc0MVZuR0RTM2VhYTZJOWhPOWNjZ1BPZUdKT0RSSHJzUkI2MURMZWhJT3U2dmNsNXotOFJGNWQ4Ym5qVmZ3WFJwcUlMcTZ5MnREV2ZlaF9mY2xLb21SazZqV0NDaGVEQXR2dFMyYXp2aFdhUU4zbzhycml6Z2FRNF9tR0d4ejdHYVpyN1gyZFNSUHlDQ0NManJDV3hFaGczWUxnZW1DVWlBeTA4ZE4xZC03NFF6c2hGR1h2RlFGWm5oNGtR?oc=5",
+   "query": "IM8"
   },
   {
    "date": "2026-11-30",
    "title": "TD Cowen initiated coverage on Prenetics Group Ltd. with a new price target - Quantisnow",
    "source": "Quantisnow",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnJwMldUSlhTTVpGVUsyMlIxeUdzYnBubEhXLXl4a0k4NVQyTFhBb2NuZmRNZnRWR1ppcU15cXlzWkJtUG8xWkVhVDlRR2NUcThqWlJ3aVlPRmttdjh5SDFXcmVJcWp5RjVRN2t5d3pBeWlYM0RYMXVHNkZ4SlpOLXdieHc4WU9Uakl5UVdMRUVka0I4LVVDZTdHOWxLamhWMWc?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "TD Cowen initiates coverage of Prenetics Global at Buy, sets price target at $15 - TradingView",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2ljdmZiT0VyRGd2bmlCbEtQREZyMFZMandQTUg5VWN6U1YwT0ZFOHFqRU1BSGxqQTFPWTRCUDBvcC1RUGI1MUZRV0hfWkdqNEdfMWprNlRIUmYtR3g3aTN0RXlLVi1XVUJHU3RrMmY0a19hMG9JTmJJeV9zam9kdFI2VU5oZ3BpRWRNU0Q5SWt3U0xLX2hNd2p2MWNxNmU2djRNMl84emgwbEZQcHc5TFB1Uzd0VXNFUktsTUJWSGRaU2Rtb2JaQnloZjIzRmFBOU9janFiYw?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Prenetics stock initiated at Buy by TD Cowen with $15 price target - Investing.com",
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV1FKeGV1ZVJsRS0xVTB6Q2NrVlJsYk5sOGsxZUxsZ2ljbGJnbXZfeUxFbENJemFZY21yQVJ5Mk5tdHg1XzlTZVczVV9KQmhxaFYwbFk0eEh6cUpYUWZEdlZocFp0a1hsbktIUEJxb2puRzBxWjV4bzBNemFuVFBPQjVvNzNPYml5YmJxNVVhczg1S2xZQW5TZ0VqRnVFQmxuQ25fd0pOUzVRUkhheFRUMzBzeF9vNWFyTjBEejE3bmNnUzA?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16103,13 +16096,6 @@
    "title": "Prenetics Global (NasdaqGM:PRE) Stock Forecast & Analyst Predictions - Simply Wall St",
    "source": "Simply Wall St",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRGdLSXF6blVlYlRTQ0RTM1A2QXZuQzBac29ZT1oxUlp3eFk4SVpETnBkTmw2d3NLMUk0WjlUdktHWEVQUE96aFQyV0tBLWxHeUtBOExjeGIwLWRNbVJlQ0pIVXJHREp6OTlRdVVWMXQ1WER4Wk9LOGRXVGdMeDhDYTZ5VQ?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "TD Cowen initiates coverage of Prenetics Global at Buy, sets price target at $15 - TradingView",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2ljdmZiT0VyRGd2bmlCbEtQREZyMFZMandQTUg5VWN6U1YwT0ZFOHFqRU1BSGxqQTFPWTRCUDBvcC1RUGI1MUZRV0hfWkdqNEdfMWprNlRIUmYtR3g3aTN0RXlLVi1XVUJHU3RrMmY0a19hMG9JTmJJeV9zam9kdFI2VU5oZ3BpRWRNU0Q5SWt3U0xLX2hNd2p2MWNxNmU2djRNMl84emgwbEZQcHc5TFB1Uzd0VXNFUktsTUJWSGRaU2Rtb2JaQnloZjIzRmFBOU9janFiYw?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16184,17 +16170,59 @@
   },
   {
    "date": "2026-12-08",
+   "title": "Sabalenka, 28, builds business empire with Beckham-backed IM8 Health stake - 懂球帝",
+   "source": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55R2lLV0lpREozNFh4RWMwTmpTSkM1ZlIzWVhJMjV1cjZjcWpsWlZ1c1VFRWVuV2c0RHV6S09rNENXa1ItWkRoeWNaZUxCV1U?oc=5",
+   "query": "IM8"
+  },
+  {
+   "date": "2026-12-08",
    "title": "Form 4 Prenetics Global Ltd: Hoi Chun Lo (CFO) For: 8 December - Investing.com UK",
    "source": "Investing.com UK",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnZ0YjFHaXNKdUhQWEg3U21WWUd0T3BmZnV3dzJhLU11X0x6dFI1aUlYQ3BGcDhYaGk1eGhwcTFYb3g3VDVrcU1zVWlGbkFFc3FPQUZRelVKdVc0dnFNWjZzVERLcmpOMjB6MTVXUTN3alR0RVhGTXBTNmlsLS1Nay1Sa2FnRm9nRnBla2szeEQzX0x5eWMxUW1TUmVkVU5hNUw5cEJYYy1kX3lSYmVzMlB2TnBDSG9tWndF?oc=5",
    "query": "Prenetics"
   },
   {
-   "date": "2026-12-08",
-   "title": "Sabalenka, 28, builds business empire with Beckham-backed IM8 Health stake - 懂球帝",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55R2lLV0lpREozNFh4RWMwTmpTSkM1ZlIzWVhJMjV1cjZjcWpsWlZ1c1VFRWVuV2c0RHV6S09rNENXa1ItWkRoeWNaZUxCV1U?oc=5",
-   "query": "IM8"
+   "date": "2026-12-09",
+   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - Bluefield Daily Telegraph",
+   "source": "Bluefield Daily Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV0hRclRtOERWS0x6a2x6ZFZfNTBxSTgyU2daVDZKLWxpMU9YX3JuTERkUEhYeTZzZ2l6LXM3Y0xlVFdwUkh2RkhBMDBPSGczU25RNXZtZWw0ajZvTG9jU0pWRTRXNGUydnJXZzhsT0dvNHhYSE0yR292TmhDejZlakZUbmZnX2w4SXlid3BrQ3NucWdEYXNkZXdud2pxVVdySVVYT2U4Y1FKRXcwZ2p3ZUViU2NXQ3pNc2lITkU5b0Y1ZjZZZ3M2ZjBlVEJMeFZUZjVQRDZkeXFqeVJZaEJSY3pwaEFVNC1YbHZ3aDcxckYxTFVZZmh3UjMtLVRCU0pURFBuc3liRFdwUEdhbkROT3dzajFydlpMZDdKdUIxbjRaS29LdGdTcXQ4U0p2a3VYZjNCNg?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - CoastTV",
+   "source": "CoastTV",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZTVFM19LQzRKVVI1S256NTFXZ1hKUWF2aHdhZmxfOU1lVGw0UmpGRy00N05sTXBzOWZDNkdhT0dqbFNFTEpFQUxnLTZyVEZ3X21wZGkxSmlEMGxIUWJKZ3V1SEgtZnlhMFNwVXVFVmVMTUx0QVpCdDAwZlNmMWZrR2FtVzhtZUE5OHBRRXJ5dGxtLVp3blRlTlhlRENRLTY3bTFHLVpGWVZqdTk0SDFEemc2OUNVQVhxTG9XLVp6ODVKMHo1eVdscjY2SkY1bl9EdmdTUURPZVV2QVVEREUyWWh0VHRPV3dNSlQ1VU5fM1VqSzA1Zy1iREdZZkVaYkVScWJyV0xTbEVrZlFFMWRuRHZacw?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Prenetics (PRE) CFO Lo holds 593,719 Class A shares directly after converting stock units into 7,636 shares. - StockTitan",
+   "source": "StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJKZGt1SlQ5SVJDZW4zaUZJYko2bS02OHR3cDBhMG53ZkczS1J6TTRjWVFXQ01rUC1VOUZpX0RTTHVCRi1hMFFEb0hGRV9GRHRJMEJoTWR5dmkyYnMzOFNfd3dQVGR2RG5UWjlrSlNORFBFSlB1RzhfTGNvZVpNVHJUZ0lRb2IzR3duM1h4eVItOEJKR2NzbHZLdUk5Y2VLNTVLdjdHZnFTX0FDN0hScFNxQQ?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "PRE: Prenetics Global Limited Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+   "source": "Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJdHlwTUE0VFgxN3NpdHNwRWlLdnQwYVZ3VkdwcVhqUXNMSlhsOHdKdTNKY1NEdVdZelRGeVlQMUM4MXkwcXNpSw?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Prenetics Global: Clashing Views Over Capital Allocation (NASDAQ:PRE) - Seeking Alpha",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYm5MNERSM2hBS0h3QWc5djUxV096a0Y2V0x2VDBsdWt1Ri1nYmM5dlBjanRodUdYTjNOVW5UWGJJRFlXcXF6MUo3bkNlUWJYNDRYbUFaTWNHY1dibjlZWklGd2lZQWRfc1hQUHdNbS1oQjRPLVBCUGs5Y1A4Mlo4Q3V1ak9HaU11RGhveF9tcHh6LXpBa2ZCWk1tT1g?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - Go Skagit",
+   "source": "Go Skagit",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSnlrdWwwR2dtenQxaEx4d2M3Vl9MekZLRHJoeXZ1a21JMHRvRk1GNHlzTVRPUzVGM3R2dmR0VkFKM3lHWEFyZWtpcXlzSHdkVWVIT050VFo4V3c0b292cWw4X01HU2NMczJiZ2F0LUZkeS1MRDBnR3BJSF9LQVdrMG84eC1MM1FzXzkzNVFXcG1HdVJLMnV5UlJFc0tfRFpydV9tOWcwdzJYdksyck9penA0VUpUQW1FQ3JVQ0ozRWcxazFGSy1rdnpTS01CeDhLeTFkenRScng4VWtzZmxJWkpkUkdvY3hyOTVnbjI5V3dNYmxGa0tnbHNWMkxPZWNCSFJBSHdqR0dpNXJ4eXQ5UjNxa2k5blF6X2tmSGpjc2k?oc=5",
+   "query": "Prenetics"
   },
   {
    "date": "2026-12-09",
@@ -16208,27 +16236,6 @@
    "title": "Form 4 Prenetics Global Ltd For: Dec 08 Filed by: Lo Hoi Chun - StreetInsider",
    "source": "StreetInsider",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZU1BM1RZNjR5OEJTMTZzb1ZZWS1tMUZxTi15QkFvVkVlZVllazJCOExSRXM5ZWotaUR5c2I1bEQ5QkpDd1czbjdMRXI3YVdoNmpSdnNjRGV5T0d5emk0dkNrZHRZUWlUb0d4QkhsMGlaa1BXUldaRnBnOHp1bS1GdG1fZ2piREF5QUNZa2Q2el9TWUdweVNfYjRIdEo4Z0c2VXlON1J4ekIzMlNnUG1Wb2s3ZHN0RXp1bmhPem1R?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - Bluefield Daily Telegraph",
-   "source": "Bluefield Daily Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV0hRclRtOERWS0x6a2x6ZFZfNTBxSTgyU2daVDZKLWxpMU9YX3JuTERkUEhYeTZzZ2l6LXM3Y0xlVFdwUkh2RkhBMDBPSGczU25RNXZtZWw0ajZvTG9jU0pWRTRXNGUydnJXZzhsT0dvNHhYSE0yR292TmhDejZlakZUbmZnX2w4SXlid3BrQ3NucWdEYXNkZXdud2pxVVdySVVYT2U4Y1FKRXcwZ2p3ZUViU2NXQ3pNc2lITkU5b0Y1ZjZZZ3M2ZjBlVEJMeFZUZjVQRDZkeXFqeVJZaEJSY3pwaEFVNC1YbHZ3aDcxckYxTFVZZmh3UjMtLVRCU0pURFBuc3liRFdwUEdhbkROT3dzajFydlpMZDdKdUIxbjRaS29LdGdTcXQ4U0p2a3VYZjNCNg?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - Go Skagit",
-   "source": "Go Skagit",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSnlrdWwwR2dtenQxaEx4d2M3Vl9MekZLRHJoeXZ1a21JMHRvRk1GNHlzTVRPUzVGM3R2dmR0VkFKM3lHWEFyZWtpcXlzSHdkVWVIT050VFo4V3c0b292cWw4X01HU2NMczJiZ2F0LUZkeS1MRDBnR3BJSF9LQVdrMG84eC1MM1FzXzkzNVFXcG1HdVJLMnV5UlJFc0tfRFpydV9tOWcwdzJYdksyck9penA0VUpUQW1FQ3JVQ0ozRWcxazFGSy1rdnpTS01CeDhLeTFkenRScng4VWtzZmxJWkpkUkdvY3hyOTVnbjI5V3dNYmxGa0tnbHNWMkxPZWNCSFJBSHdqR0dpNXJ4eXQ5UjNxa2k5blF6X2tmSGpjc2k?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Prenetics Global: Clashing Views Over Capital Allocation (NASDAQ:PRE) - Seeking Alpha",
-   "source": "Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYm5MNERSM2hBS0h3QWc5djUxV096a0Y2V0x2VDBsdWt1Ri1nYmM5dlBjanRodUdYTjNOVW5UWGJJRFlXcXF6MUo3bkNlUWJYNDRYbUFaTWNHY1dibjlZWklGd2lZQWRfc1hQUHdNbS1oQjRPLVBCUGs5Y1A4Mlo4Q3V1ak9HaU11RGhveF9tcHh6LXpBa2ZCWk1tT1g?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16247,16 +16254,9 @@
   },
   {
    "date": "2026-12-09",
-   "title": "PRE: Prenetics Global Limited Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
-   "source": "Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJdHlwTUE0VFgxN3NpdHNwRWlLdnQwYVZ3VkdwcVhqUXNMSlhsOHdKdTNKY1NEdVdZelRGeVlQMUM4MXkwcXNpSw?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Prenetics (PRE) CFO Lo holds 593,719 Class A shares directly after converting stock units into 7,636 shares. - StockTitan",
-   "source": "StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJKZGt1SlQ5SVJDZW4zaUZJYko2bS02OHR3cDBhMG53ZkczS1J6TTRjWVFXQ01rUC1VOUZpX0RTTHVCRi1hMFFEb0hGRV9GRHRJMEJoTWR5dmkyYnMzOFNfd3dQVGR2RG5UWjlrSlNORFBFSlB1RzhfTGNvZVpNVHJUZ0lRb2IzR3duM1h4eVItOEJKR2NzbHZLdUk5Y2VLNTVLdjdHZnFTX0FDN0hScFNxQQ?oc=5",
+   "title": "Form 4 Prenetics Global Ltd: Hoi Chun Lo (CFO) For: 8 December - Investing.com Canada",
+   "source": "Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlZlNndibVZ3cm9RNVM1a0Zwc0tHSU9SeDQtWkZ2TExXWmZ4RGRZekl1blZBQlNsVTA1dHY5ek1PODA0U20xeXBkQWZPMXN1QkZxNWNvNDlwTWxmcHVOS2o4c05mb3FjWDUxTmhjcXMtSHNHVDAwSHFGaEdMTnd3cnRrTWZFN2ZvWTlZNm51Qlc5UGVsdWh6cTVMZGI5RWE5bUtBdy1YaHdIXzN6Wk5xdkhINWthTmpCSXdn?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16268,17 +16268,24 @@
   },
   {
    "date": "2026-12-11",
-   "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion Fencer Miles Chamley-Watson as Global Athlete Ambassador and Shareholder - Bluefield Daily Telegraph",
-   "source": "Bluefield Daily Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONmhOUEpLaGc3MngyVjNhcldMLTJqaDFmb1M5S3NnMXNHdW9KSDNIZGY1WjU3UUd5THdWeEF2dWtxRS1Ec3JqcTVpUEY1cGpLcW5JRlpHajBFNkZKdmM1Y0cxd2wyTElHeHI5ejRlVHN3SnBvQndXWHFhNFhoU0ltb0lJcElBQWZ6ZUxfZjBMMzQwSC00OV9nUWgxenFTTFBBdGFVbjA2VzllVDlreEREeG1KaDJfNGNoVlhOd19EenlxUFROUmR5ZktfSDUxeFNTbTZwZ0wwQmZmUENkeFVUTGFSNzlSQmlFSmtWbG13OU85NC0zTFpURnZNblpoRVhWTEFFcnJzTlRfaFNyMVQ2bFUzbF9DMlZjajhFenBYZ3JXdk1sRl9uS2NSY0cxM0txc0E?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-11",
    "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion Fencer Miles Chamley-Watson as Global Athlete Ambassador and Shareholder - Business Wire",
    "source": "Business Wire",
    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVXdrNnVHSkJiTFZ5OU5nRV9LUm5ma1M2SDdDdWdxREVQWFh3WWZ2dWtlZFNsTnVXQWI3NVhpbGhic245bTg0THVkcGJaaTFZd3ZEcmVDMXN2SnVnMjQyRzFYRWI4Sjk2VWFBdE1OMXFkeXlkWEkzTjBRenVRTFVheThwWWZsMFMycm05MnFCQVdRbnBLYklYWi1vaXBFeHd3dFZnRkRSb0RiVF82RkIxSF9VbWtvQTlxZ2dyZUY0cmpCVk9WV3V6eWxwaEFjeE1MR1EwU2tySmhqQTNlVms1eEd6YVRZSmN5T0JQSlhwcEEtUHNfQ3VESngwc05XTG1nWjh2OF9NYnhya1FGcWxETkczQUZOdVJLVUhwTVdR?oc=5",
    "query": "IM8"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Prenetics Global Limited (PRE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "source": "Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCcG9YazFseGRtckNVSHU3V2JyUE0yMTBKSnRiVVZueW03YkdfS2lWb2toZXZVOFloV2RUSHlYWmtiSWhlNVU1R1BQZlBnSG5n?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Prenetics Global (PRE) Stock Chart & Technical Analysis - StockTitan",
+   "source": "StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zOEh2OHRwd25MVEo5LTRJZERwdmpBMjJoWWM2LUtCTzdwUXN6SEtjVThKWEItX0x3VnU4VldGRGxCNkVWVzZkdDVIcFhxUFE?oc=5",
+   "query": "Prenetics"
   },
   {
    "date": "2026-12-11",
@@ -16289,9 +16296,16 @@
   },
   {
    "date": "2026-12-11",
-   "title": "Prenetics Global (PRE) Stock Chart & Technical Analysis - StockTitan",
-   "source": "StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zOEh2OHRwd25MVEo5LTRJZERwdmpBMjJoWWM2LUtCTzdwUXN6SEtjVThKWEItX0x3VnU4VldGRGxCNkVWVzZkdDVIcFhxUFE?oc=5",
+   "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion Fencer Miles Chamley-Watson as Global Athlete Ambassador and Shareholder - Eagle-Tribune",
+   "source": "Eagle-Tribune",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSnpyVVNqRU9tSF9IaWlzbWtmczVIdlZ0TDVXRVhBOW41ZDY0RWZ1X2kzN25pMHMzbG5idGNSRU1EOEhaREx6dGtISFN5enlLQk1jbzNQU2JhcXhDTmNZeHlCajFGelQtNDRNeGlxcmIyem5xS0ZJTGttY2pzRTJBTDgydGozZzhhZ2U1N0RXX0x3d0RVLXRQVkU0TTdUWUFLSDFHeE16RlIzX2IycGRSUmNhX1N2WnQxel9CTlJCMWd0U2ZjTjJaM2ZkUTVJQ045aEVmS3pweF9FNkduQWRhcG83anp2RTJ4LUlxcUFhMVFEbTQ2MVYxZEpoR0FaQmN5SXpEUmdkUjZYeUdjQ0hEUXdOb2laYkZxWW1kWTVETEk?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion Fencer Miles Chamley-Watson as Global Athlete Ambassador and Shareholder - Bluefield Daily Telegraph",
+   "source": "Bluefield Daily Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONmhOUEpLaGc3MngyVjNhcldMLTJqaDFmb1M5S3NnMXNHdW9KSDNIZGY1WjU3UUd5THdWeEF2dWtxRS1Ec3JqcTVpUEY1cGpLcW5JRlpHajBFNkZKdmM1Y0cxd2wyTElHeHI5ejRlVHN3SnBvQndXWHFhNFhoU0ltb0lJcElBQWZ6ZUxfZjBMMzQwSC00OV9nUWgxenFTTFBBdGFVbjA2VzllVDlreEREeG1KaDJfNGNoVlhOd19EenlxUFROUmR5ZktfSDUxeFNTbTZwZ0wwQmZmUENkeFVUTGFSNzlSQmlFSmtWbG13OU85NC0zTFpURnZNblpoRVhWTEFFcnJzTlRfaFNyMVQ2bFUzbF9DMlZjajhFenBYZ3JXdk1sRl9uS2NSY0cxM0txc0E?oc=5",
    "query": "Prenetics"
   }
  ]
