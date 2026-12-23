@@ -1,30 +1,4 @@
 source,status,note,ts,run_ts
-prices.nasdaq,ok,464 rows,2026-11-07T08:20:53,2026-11-07 08:21
-prices.peers,ok,464 rows,2026-11-07T08:20:54,2026-11-07 08:21
-prices.intraday_1m,ok,7 days,2026-11-07T08:20:54,2026-11-07 08:21
-finra.regsho_daily,ok,"+17 days, total 262",2026-11-07T08:20:55,2026-11-07 08:21
-finra.otc_weekly,ok,242 rows since 2026-07-30; latest week 2026-09-28,2026-11-07T08:20:55,2026-11-07 08:21
-finra.otc_monthly,ok,8 rows,2026-11-07T08:20:56,2026-11-07 08:21
-finra.short_interest,ok,latest 2026-10-15,2026-11-07T08:20:56,2026-11-07 08:21
-sec.edgar_filings,ok,101 filings; latest 2026-11-05,2026-11-07T08:20:57,2026-11-07 08:21
-sec.form4,ok,no new Form 4,2026-11-07T08:20:57,2026-11-07 08:21
-sec.edgar_events,ok,no new docs,2026-11-07T08:20:57,2026-11-07 08:21
-sec.13f,ok,307 hits; nothing new,2026-11-07T08:20:58,2026-11-07 08:21
-sec.ftd,ok,no new period files,2026-11-07T08:21:01,2026-11-07 08:21
-sec.shares,ok,"latest 16,874,089 as of 2025-12-31",2026-11-07T08:21:01,2026-11-07 08:21
-nasdaq.circuit_breaker,ok,+2 days; in effect [],2026-11-07T08:21:03,2026-11-07 08:21
-nasdaq.threshold,ok,+2 days; on list [],2026-11-07T08:21:04,2026-11-07 08:21
-nasdaq.institutional,ok,inst own 8.02%; holders 40,2026-11-07T08:21:06,2026-11-07 08:21
-nasdaq.insiders,ok,15 rows,2026-11-07T08:21:07,2026-11-07 08:21
-nasdaq.short_interest,ok,23 rows,2026-11-07T08:21:09,2026-11-07 08:21
-options.yahoo,ok,OI C1318/P139,2026-11-07T08:21:10,2026-11-07 08:21
-social.stocktwits,ok,watch 2881; +0 msgs,2026-11-07T08:21:10,2026-11-07 08:21
-social.reddit,skip,blocked,2026-11-07T08:21:10,2026-11-07 08:21
-borrow.iborrowdesk,skip,unreachable,2026-11-07T08:21:15,2026-11-07 08:21
-analysts.yahoo,ok,PT mean 38.44444,2026-11-07T08:21:15,2026-11-07 08:21
-news.google_rss,ok,92 items,2026-11-07T08:21:16,2026-11-07 08:21
-prices.yahoo,ok,464 rows,2026-11-08T08:37:20,2026-11-08 08:37
-prices.stooq,skip,empty/blocked,2026-11-08T08:37:20,2026-11-08 08:37
 prices.nasdaq,ok,464 rows,2026-11-08T08:37:23,2026-11-08 08:37
 prices.peers,ok,464 rows,2026-11-08T08:37:23,2026-11-08 08:37
 prices.intraday_1m,ok,7 days,2026-11-08T08:37:23,2026-11-08 08:37
@@ -1999,3 +1973,29 @@ social.reddit,skip,blocked,2026-12-23T08:27:47,2026-12-23 08:27
 borrow.iborrowdesk,skip,unreachable,2026-12-23T08:27:52,2026-12-23 08:27
 analysts.yahoo,ok,PT mean 34.1,2026-12-23T08:27:52,2026-12-23 08:27
 news.google_rss,ok,200 items,2026-12-23T08:27:53,2026-12-23 08:27
+prices.yahoo,ok,495 rows,2026-12-23T17:40:07,2026-12-23 17:51
+prices.stooq,skip,empty/blocked,2026-12-23T17:44:16,2026-12-23 17:51
+prices.nasdaq,skip,empty/blocked,2026-12-23T17:46:25,2026-12-23 17:51
+prices.peers,ok,496 rows,2026-12-23T17:46:26,2026-12-23 17:51
+prices.intraday_1m,ok,7 days,2026-12-23T17:46:26,2026-12-23 17:51
+finra.regsho_daily,ok,"+16 days, total 293",2026-12-23T17:46:27,2026-12-23 17:51
+finra.otc_weekly,ok,244 rows since 2026-09-17; latest week 2026-11-16,2026-12-23T17:46:28,2026-12-23 17:51
+finra.otc_monthly,ok,8 rows,2026-12-23T17:46:28,2026-12-23 17:51
+finra.short_interest,ok,latest 2026-11-30,2026-12-23T17:46:29,2026-12-23 17:51
+sec.edgar_filings,ok,114 filings; latest 2026-12-21,2026-12-23T17:46:29,2026-12-23 17:51
+sec.form4,ok,no new Form 4,2026-12-23T17:46:29,2026-12-23 17:51
+sec.edgar_events,ok,no new docs,2026-12-23T17:46:29,2026-12-23 17:51
+sec.13f,ok,362 hits; nothing new,2026-12-23T17:46:34,2026-12-23 17:51
+sec.ftd,ok,fetched ['202611b']; +4 rows,2026-12-23T17:46:36,2026-12-23 17:51
+sec.shares,ok,"latest 16,874,089 as of 2025-12-31",2026-12-23T17:46:36,2026-12-23 17:51
+nasdaq.circuit_breaker,ok,+2 days; in effect [],2026-12-23T17:46:38,2026-12-23 17:51
+nasdaq.threshold,ok,+1 days; on list [],2026-12-23T17:46:40,2026-12-23 17:51
+nasdaq.institutional,skip,blocked/empty,2026-12-23T17:48:04,2026-12-23 17:51
+nasdaq.insiders,skip,blocked/empty,2026-12-23T17:49:29,2026-12-23 17:51
+nasdaq.short_interest,skip,blocked/empty,2026-12-23T17:50:54,2026-12-23 17:51
+options.yahoo,ok,OI C1573/P79,2026-12-23T17:50:54,2026-12-23 17:51
+social.stocktwits,ok,watch 4453; +0 msgs,2026-12-23T17:50:54,2026-12-23 17:51
+social.reddit,skip,blocked,2026-12-23T17:50:54,2026-12-23 17:51
+borrow.iborrowdesk,skip,unreachable,2026-12-23T17:50:59,2026-12-23 17:51
+analysts.yahoo,ok,PT mean 34.1,2026-12-23T17:50:59,2026-12-23 17:51
+news.google_rss,ok,200 items,2026-12-23T17:51:00,2026-12-23 17:51
