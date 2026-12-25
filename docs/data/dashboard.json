@@ -1,7 +1,7 @@
 {
  "meta": {
   "symbol": "PRE",
-  "built_at": "2026-12-25 08:42 UTC",
+  "built_at": "2026-12-25 17:32 UTC",
   "last_trade_date": "2026-12-24",
   "shares_a": 15356748,
   "sources": [
@@ -9,157 +9,157 @@
     "source": "prices.yahoo",
     "status": "ok",
     "note": "497 rows",
-    "ts": "2026-12-25T08:35:45"
+    "ts": "2026-12-25T17:26:02"
    },
    {
     "source": "prices.stooq",
     "status": "skip",
     "note": "empty/blocked",
-    "ts": "2026-12-25T08:35:46"
+    "ts": "2026-12-25T17:26:03"
    },
    {
     "source": "prices.nasdaq",
     "status": "skip",
     "note": "empty/blocked",
-    "ts": "2026-12-25T08:37:55"
+    "ts": "2026-12-25T17:28:12"
    },
    {
     "source": "prices.peers",
     "status": "ok",
     "note": "497 rows",
-    "ts": "2026-12-25T08:37:55"
+    "ts": "2026-12-25T17:28:13"
    },
    {
     "source": "prices.intraday_1m",
     "status": "ok",
     "note": "7 days",
-    "ts": "2026-12-25T08:37:56"
+    "ts": "2026-12-25T17:28:13"
    },
    {
     "source": "finra.regsho_daily",
     "status": "ok",
-    "note": "+17 days, total 295",
-    "ts": "2026-12-25T08:37:56"
+    "note": "+16 days, total 295",
+    "ts": "2026-12-25T17:28:14"
    },
    {
     "source": "finra.otc_weekly",
     "status": "ok",
     "note": "244 rows since 2026-09-17; latest week 2026-11-16",
-    "ts": "2026-12-25T08:37:56"
+    "ts": "2026-12-25T17:28:14"
    },
    {
     "source": "finra.otc_monthly",
     "status": "ok",
     "note": "8 rows",
-    "ts": "2026-12-25T08:37:57"
+    "ts": "2026-12-25T17:28:15"
    },
    {
     "source": "finra.short_interest",
     "status": "ok",
     "note": "latest 2026-12-15",
-    "ts": "2026-12-25T08:37:57"
+    "ts": "2026-12-25T17:28:15"
    },
    {
     "source": "sec.edgar_filings",
     "status": "ok",
     "note": "114 filings; latest 2026-12-21",
-    "ts": "2026-12-25T08:37:57"
+    "ts": "2026-12-25T17:28:15"
    },
    {
     "source": "sec.form4",
     "status": "ok",
     "note": "no new Form 4",
-    "ts": "2026-12-25T08:37:57"
+    "ts": "2026-12-25T17:28:15"
    },
    {
     "source": "sec.edgar_events",
     "status": "ok",
     "note": "no new docs",
-    "ts": "2026-12-25T08:37:57"
+    "ts": "2026-12-25T17:28:15"
    },
    {
     "source": "sec.13f",
     "status": "ok",
     "note": "362 hits; nothing new",
-    "ts": "2026-12-25T08:38:05"
+    "ts": "2026-12-25T17:28:21"
    },
    {
     "source": "sec.ftd",
     "status": "ok",
     "note": "fetched ['202611b']; +4 rows",
-    "ts": "2026-12-25T08:38:06"
+    "ts": "2026-12-25T17:28:23"
    },
    {
     "source": "sec.shares",
     "status": "ok",
     "note": "latest 16,874,089 as of 2025-12-31",
-    "ts": "2026-12-25T08:38:07"
+    "ts": "2026-12-25T17:28:23"
    },
    {
     "source": "nasdaq.circuit_breaker",
     "status": "ok",
     "note": "+2 days; in effect []",
-    "ts": "2026-12-25T08:38:08"
+    "ts": "2026-12-25T17:28:25"
    },
    {
     "source": "nasdaq.threshold",
     "status": "ok",
     "note": "+2 days; on list []",
-    "ts": "2026-12-25T08:38:10"
+    "ts": "2026-12-25T17:28:27"
    },
    {
     "source": "nasdaq.institutional",
     "status": "skip",
     "note": "blocked/empty",
-    "ts": "2026-12-25T08:39:34"
+    "ts": "2026-12-25T17:29:51"
    },
    {
     "source": "nasdaq.insiders",
     "status": "skip",
     "note": "blocked/empty",
-    "ts": "2026-12-25T08:40:59"
+    "ts": "2026-12-25T17:31:16"
    },
    {
     "source": "nasdaq.short_interest",
     "status": "skip",
     "note": "blocked/empty",
-    "ts": "2026-12-25T08:42:24"
+    "ts": "2026-12-25T17:32:41"
    },
    {
     "source": "options.yahoo",
     "status": "ok",
     "note": "OI C1573/P79",
-    "ts": "2026-12-25T08:42:24"
+    "ts": "2026-12-25T17:32:41"
    },
    {
     "source": "social.stocktwits",
     "status": "ok",
-    "note": "watch 4450; +0 msgs",
-    "ts": "2026-12-25T08:42:24"
+    "note": "watch 4449; +0 msgs",
+    "ts": "2026-12-25T17:32:41"
    },
    {
     "source": "social.reddit",
     "status": "skip",
     "note": "blocked",
-    "ts": "2026-12-25T08:42:24"
+    "ts": "2026-12-25T17:32:41"
    },
    {
     "source": "borrow.iborrowdesk",
     "status": "skip",
     "note": "unreachable",
-    "ts": "2026-12-25T08:42:30"
+    "ts": "2026-12-25T17:32:46"
    },
    {
     "source": "analysts.yahoo",
     "status": "ok",
     "note": "PT mean 34.1",
-    "ts": "2026-12-25T08:42:30"
+    "ts": "2026-12-25T17:32:47"
    },
    {
     "source": "news.google_rss",
     "status": "ok",
     "note": "200 items",
-    "ts": "2026-12-25T08:42:31"
+    "ts": "2026-12-25T17:32:48"
    }
   ],
   "baseline_ats_pct": 24.1
@@ -349,7 +349,7 @@
   {
    "group": "散户 / 活跃交易者",
    "signal": "Stocktwits 近 7 日消息 / 关注数",
-   "value": "0 条 / 4450",
+   "value": "0 条 / 4449",
    "reading": "沉默=无追涨盘也无接盘；放量讨论+下跌=投降",
    "source": "Stocktwits API",
    "asof": "2026-12-24"
@@ -13132,7 +13132,7 @@
    "date": "2026-12-25",
    "st_msgs": 0,
    "reddit_posts": 0,
-   "st_watchlist": 4450.0
+   "st_watchlist": 4449.0
   }
  ],
  "stocktwits_recent": [
@@ -16166,51 +16166,9 @@
  "news": [
   {
    "date": "2026-12-08",
-   "title": "Sabalenka, 28, builds business empire with Beckham-backed IM8 Health stake - 懂球帝",
-   "source": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55R2lLV0lpREozNFh4RWMwTmpTSkM1ZlIzWVhJMjV1cjZjcWpsWlZ1c1VFRWVuV2c0RHV6S09rNENXa1ItWkRoeWNaZUxCV1U?oc=5",
-   "query": "IM8"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as... - Quantisnow",
-   "source": "Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlBOYkJWTmNNb2Z5T282Z1ZMXzFMc1lGWFlzeTBaXzdLSzNYdkRwaFpodm1PdVpEel9vOVRlRGxJX3RvM05LT0xUM3otNzdKdHNGRU9jeWhYQWZhYWtWWG5XNHcyZlBrT1pudk9vV2cza1F4bEEyOUNhSFd5N0txMktUaE5wa2llcVh1M0RIM0pXUEpTb2QtTVhKdXdrOXpqT0pfTFJWZWNFbnBNaFRVV3Z5MTRuQlFodkZJ?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Prenetics' IM8 Names Champion Fencer Chamley-Watson Ambassador - StockTitan",
-   "source": "StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVBUU3hBN1J3YTZDLTBsVmxaMkxkd0dnUkNjUXEtYmZDNTBHMzd4X2RyYjBfbVRxZFJhZEhvMVZFZ0ZxWjBvUExjZG8xYmx0VzNSbUxmUXlsdzRHZDhqOFo3QzFWdGNtZS1EY052a29vUmUteXpqZVR1ZzRnbXFXdmU1Q3kzSWRyVXJ5c1dzUVlEWUtOZHprQlhhdkEwdHJIdVpTTmp0Ml9BeThhTVVwTGFLaGlyTk5f?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "PRENW Stock Warrant Price and Chart — NASDAQ:PRENW - TradingView",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wTm90eFJPVHBzd2Itc2k1WHgtcXZNV3o4SjVpeHpVSUpiVUN1RWxiMlJrc2FGX2RuZmwtWFYxOTVxMUxVUmdHMzJseU0zdXhHR1llZDN6X18xQ2NnekE?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Form 4 Prenetics Global Ltd For: Dec 08 Filed by: Lo Hoi Chun - StreetInsider",
-   "source": "StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZU1BM1RZNjR5OEJTMTZzb1ZZWS1tMUZxTi15QkFvVkVlZVllazJCOExSRXM5ZWotaUR5c2I1bEQ5QkpDd1czbjdMRXI3YVdoNmpSdnNjRGV5T0d5emk0dkNrZHRZUWlUb0d4QkhsMGlaa1BXUldaRnBnOHp1bS1GdG1fZ2piREF5QUNZa2Q2el9TWUdweVNfYjRIdEo4Z0c2VXlON1J4ekIzMlNnUG1Wb2s3ZHN0RXp1bmhPem1R?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion... - Quantisnow",
-   "source": "Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2p5VmJSWTNSYXdsSnBqSWlRM3E5Mzk2QmpFSUUtcGxkWXJlVHczNGlmRGhTUTNQMVlQdFM4SmZ6YUJ3cnN6QW9wbXBGWWwxRFA3RmxRUUF4QlROLUNrbThxUVhZNTQxdVAzUko0TGRKQkNxQVB3UGxwRVBTaXZwd2o1NEJENHF4VFNTbzNoWGhsVGVZUTRob3NvNnNGRVduQlBxS2VpcFB0bUZBbi0tSDlkZTI4QQ?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - CoastTV",
-   "source": "CoastTV",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZTVFM19LQzRKVVI1S256NTFXZ1hKUWF2aHdhZmxfOU1lVGw0UmpGRy00N05sTXBzOWZDNkdhT0dqbFNFTEpFQUxnLTZyVEZ3X21wZGkxSmlEMGxIUWJKZ3V1SEgtZnlhMFNwVXVFVmVMTUx0QVpCdDAwZlNmMWZrR2FtVzhtZUE5OHBRRXJ5dGxtLVp3blRlTlhlRENRLTY3bTFHLVpGWVZqdTk0SDFEemc2OUNVQVhxTG9XLVp6ODVKMHo1eVdscjY2SkY1bl9EdmdTUURPZVV2QVVEREUyWWh0VHRPV3dNSlQ1VU5fM1VqSzA1Zy1iREdZZkVaYkVScWJyV0xTbEVrZlFFMWRuRHZacw?oc=5",
+   "title": "Form 4 Prenetics Global Ltd: Hoi Chun Lo (CFO) For: 8 December - Investing.com UK",
+   "source": "Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnZ0YjFHaXNKdUhQWEg3U21WWUd0T3BmZnV3dzJhLU11X0x6dFI1aUlYQ3BGcDhYaGk1eGhwcTFYb3g3VDVrcU1zVWlGbkFFc3FPQUZRelVKdVc0dnFNWjZzVERLcmpOMjB6MTVXUTN3alR0RVhGTXBTNmlsLS1Nay1Sa2FnRm9nRnBla2szeEQzX0x5eWMxUW1TUmVkVU5hNUw5cEJYYy1kX3lSYmVzMlB2TnBDSG9tWndF?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16229,9 +16187,58 @@
   },
   {
    "date": "2026-12-09",
+   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - Go Skagit",
+   "source": "Go Skagit",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSnlrdWwwR2dtenQxaEx4d2M3Vl9MekZLRHJoeXZ1a21JMHRvRk1GNHlzTVRPUzVGM3R2dmR0VkFKM3lHWEFyZWtpcXlzSHdkVWVIT050VFo4V3c0b292cWw4X01HU2NMczJiZ2F0LUZkeS1MRDBnR3BJSF9LQVdrMG84eC1MM1FzXzkzNVFXcG1HdVJLMnV5UlJFc0tfRFpydV9tOWcwdzJYdksyck9penA0VUpUQW1FQ3JVQ0ozRWcxazFGSy1rdnpTS01CeDhLeTFkenRScng4VWtzZmxJWkpkUkdvY3hyOTVnbjI5V3dNYmxGa0tnbHNWMkxPZWNCSFJBSHdqR0dpNXJ4eXQ5UjNxa2k5blF6X2tmSGpjc2k?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion... - Quantisnow",
+   "source": "Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2p5VmJSWTNSYXdsSnBqSWlRM3E5Mzk2QmpFSUUtcGxkWXJlVHczNGlmRGhTUTNQMVlQdFM4SmZ6YUJ3cnN6QW9wbXBGWWwxRFA3RmxRUUF4QlROLUNrbThxUVhZNTQxdVAzUko0TGRKQkNxQVB3UGxwRVBTaXZwd2o1NEJENHF4VFNTbzNoWGhsVGVZUTRob3NvNnNGRVduQlBxS2VpcFB0bUZBbi0tSDlkZTI4QQ?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
    "title": "PRE: Prenetics Global Limited Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
    "source": "Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJdHlwTUE0VFgxN3NpdHNwRWlLdnQwYVZ3VkdwcVhqUXNMSlhsOHdKdTNKY1NEdVdZelRGeVlQMUM4MXkwcXNpSw?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Prenetics (PRE) CFO Lo holds 593,719 Class A shares directly after converting stock units into 7,636 shares. - StockTitan",
+   "source": "StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJKZGt1SlQ5SVJDZW4zaUZJYko2bS02OHR3cDBhMG53ZkczS1J6TTRjWVFXQ01rUC1VOUZpX0RTTHVCRi1hMFFEb0hGRV9GRHRJMEJoTWR5dmkyYnMzOFNfd3dQVGR2RG5UWjlrSlNORFBFSlB1RzhfTGNvZVpNVHJUZ0lRb2IzR3duM1h4eVItOEJKR2NzbHZLdUk5Y2VLNTVLdjdHZnFTX0FDN0hScFNxQQ?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as... - Quantisnow",
+   "source": "Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlBOYkJWTmNNb2Z5T282Z1ZMXzFMc1lGWFlzeTBaXzdLSzNYdkRwaFpodm1PdVpEel9vOVRlRGxJX3RvM05LT0xUM3otNzdKdHNGRU9jeWhYQWZhYWtWWG5XNHcyZlBrT1pudk9vV2cza1F4bEEyOUNhSFd5N0txMktUaE5wa2llcVh1M0RIM0pXUEpTb2QtTVhKdXdrOXpqT0pfTFJWZWNFbnBNaFRVV3Z5MTRuQlFodkZJ?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Form 4 Prenetics Global Ltd For: Dec 08 Filed by: Lo Hoi Chun - StreetInsider",
+   "source": "StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZU1BM1RZNjR5OEJTMTZzb1ZZWS1tMUZxTi15QkFvVkVlZVllazJCOExSRXM5ZWotaUR5c2I1bEQ5QkpDd1czbjdMRXI3YVdoNmpSdnNjRGV5T0d5emk0dkNrZHRZUWlUb0d4QkhsMGlaa1BXUldaRnBnOHp1bS1GdG1fZ2piREF5QUNZa2Q2el9TWUdweVNfYjRIdEo4Z0c2VXlON1J4ekIzMlNnUG1Wb2s3ZHN0RXp1bmhPem1R?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Prenetics' IM8 Names Champion Fencer Chamley-Watson Ambassador - StockTitan",
+   "source": "StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVBUU3hBN1J3YTZDLTBsVmxaMkxkd0dnUkNjUXEtYmZDNTBHMzd4X2RyYjBfbVRxZFJhZEhvMVZFZ0ZxWjBvUExjZG8xYmx0VzNSbUxmUXlsdzRHZDhqOFo3QzFWdGNtZS1EY052a29vUmUteXpqZVR1ZzRnbXFXdmU1Q3kzSWRyVXJ5c1dzUVlEWUtOZHprQlhhdkEwdHJIdVpTTmp0Ml9BeThhTVVwTGFLaGlyTk5f?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "PRENW Stock Warrant Price and Chart — NASDAQ:PRENW - TradingView",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wTm90eFJPVHBzd2Itc2k1WHgtcXZNV3o4SjVpeHpVSUpiVUN1RWxiMlJrc2FGX2RuZmwtWFYxOTVxMUxVUmdHMzJseU0zdXhHR1llZDN6X18xQ2NnekE?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16250,13 +16257,6 @@
   },
   {
    "date": "2026-12-09",
-   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - Go Skagit",
-   "source": "Go Skagit",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSnlrdWwwR2dtenQxaEx4d2M3Vl9MekZLRHJoeXZ1a21JMHRvRk1GNHlzTVRPUzVGM3R2dmR0VkFKM3lHWEFyZWtpcXlzSHdkVWVIT050VFo4V3c0b292cWw4X01HU2NMczJiZ2F0LUZkeS1MRDBnR3BJSF9LQVdrMG84eC1MM1FzXzkzNVFXcG1HdVJLMnV5UlJFc0tfRFpydV9tOWcwdzJYdksyck9penA0VUpUQW1FQ3JVQ0ozRWcxazFGSy1rdnpTS01CeDhLeTFkenRScng4VWtzZmxJWkpkUkdvY3hyOTVnbjI5V3dNYmxGa0tnbHNWMkxPZWNCSFJBSHdqR0dpNXJ4eXQ5UjNxa2k5blF6X2tmSGpjc2k?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-09",
    "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - Bluefield Daily Telegraph",
    "source": "Bluefield Daily Telegraph",
    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV0hRclRtOERWS0x6a2x6ZFZfNTBxSTgyU2daVDZKLWxpMU9YX3JuTERkUEhYeTZzZ2l6LXM3Y0xlVFdwUkh2RkhBMDBPSGczU25RNXZtZWw0ajZvTG9jU0pWRTRXNGUydnJXZzhsT0dvNHhYSE0yR292TmhDejZlakZUbmZnX2w4SXlid3BrQ3NucWdEYXNkZXdud2pxVVdySVVYT2U4Y1FKRXcwZ2p3ZUViU2NXQ3pNc2lITkU5b0Y1ZjZZZ3M2ZjBlVEJMeFZUZjVQRDZkeXFqeVJZaEJSY3pwaEFVNC1YbHZ3aDcxckYxTFVZZmh3UjMtLVRCU0pURFBuc3liRFdwUEdhbkROT3dzajFydlpMZDdKdUIxbjRaS29LdGdTcXQ4U0p2a3VYZjNCNg?oc=5",
@@ -16271,9 +16271,9 @@
   },
   {
    "date": "2026-12-09",
-   "title": "Prenetics (PRE) CFO Lo holds 593,719 Class A shares directly after converting stock units into 7,636 shares. - StockTitan",
-   "source": "StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJKZGt1SlQ5SVJDZW4zaUZJYko2bS02OHR3cDBhMG53ZkczS1J6TTRjWVFXQ01rUC1VOUZpX0RTTHVCRi1hMFFEb0hGRV9GRHRJMEJoTWR5dmkyYnMzOFNfd3dQVGR2RG5UWjlrSlNORFBFSlB1RzhfTGNvZVpNVHJUZ0lRb2IzR3duM1h4eVItOEJKR2NzbHZLdUk5Y2VLNTVLdjdHZnFTX0FDN0hScFNxQQ?oc=5",
+   "title": "Prenetics Announces World Champion Fencer Miles Chamley-Watson as IM8 Global Athlete Ambassador and Shareholder - CoastTV",
+   "source": "CoastTV",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZTVFM19LQzRKVVI1S256NTFXZ1hKUWF2aHdhZmxfOU1lVGw0UmpGRy00N05sTXBzOWZDNkdhT0dqbFNFTEpFQUxnLTZyVEZ3X21wZGkxSmlEMGxIUWJKZ3V1SEgtZnlhMFNwVXVFVmVMTUx0QVpCdDAwZlNmMWZrR2FtVzhtZUE5OHBRRXJ5dGxtLVp3blRlTlhlRENRLTY3bTFHLVpGWVZqdTk0SDFEemc2OUNVQVhxTG9XLVp6ODVKMHo1eVdscjY2SkY1bl9EdmdTUURPZVV2QVVEREUyWWh0VHRPV3dNSlQ1VU5fM1VqSzA1Zy1iREdZZkVaYkVScWJyV0xTbEVrZlFFMWRuRHZacw?oc=5",
    "query": "Prenetics"
   },
   {
@@ -16282,20 +16282,6 @@
    "source": "Traders Union",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRdl9aMFBuMDNhV1pMSWphQW5mQVdiTk1NUUdJU3VjUlRtNmRUa3ZsVjBheUx0QnRsOWNCU2daQ2c5Q0JzQmtoYlFOejV1eV9jQjM3aWZ5OWNyQjdzbm55dGk3aXJoYkxhaExkMGVB?oc=5",
    "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "CQN-NY-PRENETICS-GLOBAL - GazetteXtra",
-   "source": "GazetteXtra",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHJ4TENIbEdfQnJMWjF2YjhwTW55MHh1aTJ6MDFfMzBJTm8zaDBOS0t4YWxfMERXYU1CMzYyMFpxN2g3cVpKd3lXSVZlMGNlZmxURDZYS2NycVk3dDB4SUd0cGJTYmFUR3RBbEhneHVHUnhfV214RGFoTTJCdTVyTDFIV1d2MktkQU92M0Z1cXRRODdCZTBLeWlEd0ZjODJCYWpMaEtKc0MzTE01NVhUZ0ppWXhXVmh1?oc=5",
-   "query": "Prenetics"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion Fencer Miles Chamley-Watson as Global Athlete Ambassador and Shareholder - Business Wire",
-   "source": "Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVXdrNnVHSkJiTFZ5OU5nRV9LUm5ma1M2SDdDdWdxREVQWFh3WWZ2dWtlZFNsTnVXQWI3NVhpbGhic245bTg0THVkcGJaaTFZd3ZEcmVDMXN2SnVnMjQyRzFYRWI4Sjk2VWFBdE1OMXFkeXlkWEkzTjBRenVRTFVheThwWWZsMFMycm05MnFCQVdRbnBLYklYWi1vaXBFeHd3dFZnRkRSb0RiVF82RkIxSF9VbWtvQTlxZ2dyZUY0cmpCVk9WV3V6eWxwaEFjeE1MR1EwU2tySmhqQTNlVms1eEd6YVRZSmN5T0JQSlhwcEEtUHNfQ3VESngwc05XTG1nWjh2OF9NYnhya1FGcWxETkczQUZOdVJLVUhwTVdR?oc=5",
-   "query": "IM8"
   },
   {
    "date": "2026-12-11",
@@ -16327,6 +16313,20 @@
   },
   {
    "date": "2026-12-11",
+   "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion Fencer Miles Chamley-Watson as Global Athlete Ambassador and Shareholder - Business Wire",
+   "source": "Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVXdrNnVHSkJiTFZ5OU5nRV9LUm5ma1M2SDdDdWdxREVQWFh3WWZ2dWtlZFNsTnVXQWI3NVhpbGhic245bTg0THVkcGJaaTFZd3ZEcmVDMXN2SnVnMjQyRzFYRWI4Sjk2VWFBdE1OMXFkeXlkWEkzTjBRenVRTFVheThwWWZsMFMycm05MnFCQVdRbnBLYklYWi1vaXBFeHd3dFZnRkRSb0RiVF82RkIxSF9VbWtvQTlxZ2dyZUY0cmpCVk9WV3V6eWxwaEFjeE1MR1EwU2tySmhqQTNlVms1eEd6YVRZSmN5T0JQSlhwcEEtUHNfQ3VESngwc05XTG1nWjh2OF9NYnhya1FGcWxETkczQUZOdVJLVUhwTVdR?oc=5",
+   "query": "IM8"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "CQN-NY-PRENETICS-GLOBAL - GazetteXtra",
+   "source": "GazetteXtra",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHJ4TENIbEdfQnJMWjF2YjhwTW55MHh1aTJ6MDFfMzBJTm8zaDBOS0t4YWxfMERXYU1CMzYyMFpxN2g3cVpKd3lXSVZlMGNlZmxURDZYS2NycVk3dDB4SUd0cGJTYmFUR3RBbEhneHVHUnhfV214RGFoTTJCdTVyTDFIV1d2MktkQU92M0Z1cXRRODdCZTBLeWlEd0ZjODJCYWpMaEtKc0MzTE01NVhUZ0ppWXhXVmh1?oc=5",
+   "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-11",
    "title": "CORRECTING and REPLACING Prenetics' IM8 Announces World Champion Fencer Miles Chamley-Watson as Global Athlete Ambassador and Shareholder - Yahoo Finance",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR05SR2JnMktReFB4UXQ0WkZqOWZpMGFHcVpEdG8tVERwTDBJSVg2VFE0TU4xem52cTBMVm1RS3dXZHd4aWdTYkxrNk5BTmVoUjRyeTZlTFhuZzVoLXZSc1oweEpNV2thb1RyZFdOajVRdFE0aDlGLW1pOGVBREljUlhZQ3JXel9HN1pDQU5ib0pzcUFmYzkyWlFfaG82TXB2MDhwTw?oc=5",
@@ -16348,16 +16348,9 @@
   },
   {
    "date": "2026-12-16",
-   "title": "The Surprising Business Connection Between Giannis Antetokounmpo, David Beckham - Sports Illustrated",
-   "source": "Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDlLMUp2aFEzcVBoaDhHX0pLZ0YwcmxMYUlvUkNOX0FOQzY0czZ6ek1HZ0w4Nnl0RVlUTmJyRGQ5QTk5YXU2U2RkNUxFY1FfQ0JfaWplZ3JxcGNOX1doRE5jemROemQ2ZjJSN0Jwcnc4RndZN0V2ZVlHSkJhVUZGbTdiN1hkai1pMTJISlpqTzZYX1pud2YzYXdwWkVZYWo5dU5pZS01NFdnNmZoRjBEUnlJaDJkUzg?oc=5",
-   "query": "IM8"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "The Surprising Business Connection Between Giannis Antetokounmpo, David Beckham - Yahoo Sports",
-   "source": "Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjJ5YmJGVWZlWXpEYWNVTzFNeUYzVFdnMXZCSm1LMmpVQ2tBeEp4OUt3cDFRZW0wWlJidnFaMWNDTW1PRG53cUQ0dWNwY0dKYXctUDRWSXRtRjl3ZHRlMmo2WnVvdXVMWHlZU0NVMVRJZ0dhZUVNNVlfRm5oUzV5dEM4bE5DaERYZmJROUh3YlQyaUxzcmNNZUZxaHZ2M1JpcnJHUFhOcGRrVnZUblVSUQ?oc=5",
+   "title": "The Surprising Business Connection Between Giannis Antetokounmpo, David Beckham - شبكة تواصل الإخبارية",
+   "source": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VaVJ2WWNBMlprTTBJeWR1blo1eDZEQ1M5R3RQQktNRFQ5SnA1eUI4U1JpZWR5QXV1anpWS095MkFQejd6ZERZdlJpMkNyZVdHUUpN?oc=5",
    "query": "IM8"
   },
   {
@@ -16369,9 +16362,9 @@
   },
   {
    "date": "2026-12-16",
-   "title": "The Surprising Business Connection Between Giannis Antetokounmpo, David Beckham - شبكة تواصل الإخبارية",
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VaVJ2WWNBMlprTTBJeWR1blo1eDZEQ1M5R3RQQktNRFQ5SnA1eUI4U1JpZWR5QXV1anpWS095MkFQejd6ZERZdlJpMkNyZVdHUUpN?oc=5",
+   "title": "The Surprising Business Connection Between Giannis Antetokounmpo, David Beckham - Yahoo Sports",
+   "source": "Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjJ5YmJGVWZlWXpEYWNVTzFNeUYzVFdnMXZCSm1LMmpVQ2tBeEp4OUt3cDFRZW0wWlJidnFaMWNDTW1PRG53cUQ0dWNwY0dKYXctUDRWSXRtRjl3ZHRlMmo2WnVvdXVMWHlZU0NVMVRJZ0dhZUVNNVlfRm5oUzV5dEM4bE5DaERYZmJROUh3YlQyaUxzcmNNZUZxaHZ2M1JpcnJHUFhOcGRrVnZUblVSUQ?oc=5",
    "query": "IM8"
   },
   {
@@ -16380,6 +16373,13 @@
    "source": "Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUFEwakpmLVpGby1nX1ZuU3hGVkZZcEdwdTVCVUgyN3cyVS13aUxwVEJBS2JvSDhsWnhRMzA3V05qOFhWN2Q4MzRLTnVKTWZlc2tvRk85VkV6VXBTMEZPLUtKVUY5ZElaaVFVZ01QOXRfRVo3VGtRSGNjYVpwWEhkX3pkOG4xMnkwVVZBZjRsb3VfdFM4?oc=5",
    "query": "Prenetics"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "The Surprising Business Connection Between Giannis Antetokounmpo, David Beckham - Sports Illustrated",
+   "source": "Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDlLMUp2aFEzcVBoaDhHX0pLZ0YwcmxMYUlvUkNOX0FOQzY0czZ6ek1HZ0w4Nnl0RVlUTmJyRGQ5QTk5YXU2U2RkNUxFY1FfQ0JfaWplZ3JxcGNOX1doRE5jemROemQ2ZjJSN0Jwcnc4RndZN0V2ZVlHSkJhVUZGbTdiN1hkai1pMTJISlpqTzZYX1pud2YzYXdwWkVZYWo5dU5pZS01NFdnNmZoRjBEUnlJaDJkUzg?oc=5",
+   "query": "IM8"
   },
   {
    "date": "2026-12-17",
